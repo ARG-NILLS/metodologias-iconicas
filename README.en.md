@@ -58,7 +58,7 @@ Sherlock Holmes is fiction, so each of his methods comes with a real case that b
 
 - The skill doesn't collect or send your data. It is a set of text files your AI reads. Your chats stay in the AI you use, under its own rules.
 - It reads `contexto.md` only if you created it. The file stays in your folder.
-- The only program is [`scripts/armar.py`](scripts/armar.py). It runs when you add or change a character, writes inside the skill folder and never goes online.
+- The only program is [`scripts/armar.py`](skills/metodologias-iconicas/scripts/armar.py). It runs when you add or change a character, writes inside the skill folder and never goes online.
 - The characters are AI. The people and brands we name are not involved and don't endorse this.
 - What they say about health, law or money doesn't replace a professional.
 

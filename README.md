@@ -48,8 +48,7 @@ Después escribile «hablame como San Martín» o «Munger, ¿por dónde se cae 
 
 1. Activá la ejecución de código en **Settings → Capabilities**. En una cuenta de equipo, lo hace quien la administra.
 2. Descargá el repo con **Code → Download ZIP** y descomprimilo.
-3. Cambiá el nombre de la carpeta a `metodologias-iconicas`, sin `-main`.
-4. Comprimí esa carpeta y subila como skill. Los pasos del menú están en la [ayuda de Claude](https://support.claude.com/en/articles/12512180-use-skills).
+3. Adentro, entrá en `skills`, comprimí la carpeta `metodologias-iconicas` y subila como skill. Los pasos del menú están en la [ayuda de Claude](https://support.claude.com/en/articles/12512180-use-skills).
 
 </details>
 
@@ -151,7 +150,7 @@ Son como fueron, así que no esperes que te den la razón. Munger te corta, Niet
 
 Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te la pasan. Si algo no se sabe, te lo dicen. Los históricos viven en su época, así que explicarle a Lincoln qué es un celular lleva un rato.
 
-👉 [Charlas de ejemplo](ejemplos/README.md#charlas) · [Cómo es cada uno](charlas)
+👉 [Charlas de ejemplo](ejemplos/README.md#charlas) · [Cómo es cada uno](skills/metodologias-iconicas/charlas)
 
 ## 🧠 Métodos
 
@@ -172,7 +171,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | --- | --- | --- |
 | ✅ | **La carta que no se manda** | Cuando estás por contestar enojado. |
 
-[Ver la ficha completa](personajes/abraham-lincoln.md), con lo que no se copia y los mitos. [Cómo charla](charlas/abraham-lincoln.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/abraham-lincoln.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/abraham-lincoln.md).
 
 </details>
 
@@ -185,7 +184,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Primero la imagen, después las palabras** | Cuando tenés una idea en la cabeza y no te sale explicarla. |
 | ✅ | **Simple, sin perder lo importante** | Cuando ya recortaste mucho y no sabés si te pasaste. |
 
-[Ver la ficha completa](personajes/albert-einstein.md), con lo que no se copia y los mitos. [Cómo charla](charlas/albert-einstein.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/albert-einstein.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/albert-einstein.md).
 
 </details>
 
@@ -200,7 +199,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Buscar en qué se sintió menos** | Cuando alguien está furioso con vos y cada explicación que le das lo enoja más. |
 | ✅ | **Qué diría el que hizo la regla** | Cuando una regla tuya está bien, pero aplicada a este caso da algo injusto: una devolución fuera de fecha, una falta con motivo. |
 
-[Ver la ficha completa](personajes/aristoteles.md), con lo que no se copia y los mitos. [Cómo charla](charlas/aristoteles.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/aristoteles.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/aristoteles.md).
 
 </details>
 
@@ -214,7 +213,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Desarmar y volver a escribir** | Cuando querés mejorar en un oficio copiando a alguien bueno. |
 | ✅ | **Pedir un favor chico** | Cuando querés acercarte a alguien frío o que no te quiere. |
 
-[Ver la ficha completa](personajes/benjamin-franklin.md), con lo que no se copia y los mitos. [Cómo charla](charlas/benjamin-franklin.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/benjamin-franklin.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/benjamin-franklin.md).
 
 </details>
 
@@ -229,7 +228,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Otro programa para la tarde** | Cuando ya conseguiste lo que buscabas a los veinte o treinta y seguís corriendo igual, pero sin ganas. |
 | ✅ | **El sueño, sin diccionario** | Cuando te despertás con un sueño que te queda dando vueltas y estás por buscar en internet qué significa. |
 
-[Ver la ficha completa](personajes/carl-jung.md), con lo que no se copia y los mitos. [Cómo charla](charlas/carl-jung.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/carl-jung.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/carl-jung.md).
 
 </details>
 
@@ -242,7 +241,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Una carpeta por tema** | Cuando tenés varios proyectos y las notas quedan perdidas. |
 | ✅ | **Borrador feo primero** | Cuando tenés que escribir algo largo y no arrancás. |
 
-[Ver la ficha completa](personajes/charles-darwin.md), con lo que no se copia y los mitos. [Cómo charla](charlas/charles-darwin.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/charles-darwin.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/charles-darwin.md).
 
 </details>
 
@@ -259,7 +258,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Doble análisis** | Al negociar, comprar o responder a una oferta que apura. |
 | ✅ | **Lista de control** | Cuando repetís una entrega o publicación y se escapan los mismos errores. |
 
-[Ver la ficha completa](personajes/charlie-munger.md), con lo que no se copia y los mitos. [Cómo charla](charlas/charlie-munger.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/charlie-munger.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/charlie-munger.md).
 
 </details>
 
@@ -274,7 +273,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | 🟡 | **La fama también se revisa** | Cuando todos te hablan pestes, o maravillas, de alguien que estás por contratar o de un socio posible. |
 | 🟡 | **Aconsejar bien y saber parar** | Cuando le repetiste lo mismo a un amigo varias veces, no te hace caso y ya se está arruinando la relación. |
 
-[Ver la ficha completa](personajes/confucio.md), con lo que no se copia y los mitos. [Cómo charla](charlas/confucio.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/confucio.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/confucio.md).
 
 </details>
 
@@ -299,7 +298,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Árbol semántico** | Al aprender o enseñar un tema nuevo. |
 | 🟡 | **Ofensiva concentrada (surge)** | Ante una crisis puntual con fecha. |
 
-[Ver la ficha completa](personajes/elon-musk.md), con lo que no se copia y los mitos. [Cómo charla](charlas/elon-musk.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/elon-musk.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/elon-musk.md).
 
 </details>
 
@@ -312,7 +311,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Preguntas que no traen la respuesta** | Cuando te contestan «todo bien» y después no era así, o vas a hacer una encuesta. |
 | ✅ | **Que el dato entre por los ojos** | Cuando tenés los números y nadie te hace caso. |
 
-[Ver la ficha completa](personajes/florence-nightingale.md), con lo que no se copia y los mitos. [Cómo charla](charlas/florence-nightingale.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/florence-nightingale.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/florence-nightingale.md).
 
 </details>
 
@@ -327,7 +326,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Para qué nació y para qué se usa hoy** | Cuando hay un trámite, un premio o una reunión fija que todos defienden, pero cada uno te da un motivo distinto. |
 | ✅ | **Hábitos cortos** | Cuando una rutina que te hacía bien ya te pesa y la seguís nada más que por culpa. |
 
-[Ver la ficha completa](personajes/friedrich-nietzsche.md), con lo que no se copia y los mitos. [Cómo charla](charlas/friedrich-nietzsche.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/friedrich-nietzsche.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/friedrich-nietzsche.md).
 
 </details>
 
@@ -345,7 +344,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Si la anécdota contradice al dato** | Cuando el tablero dice que está todo bien y los clientes se quejan. |
 | 🟡 | **Comunicado de prensa primero** | Al arrancar un producto o servicio nuevo. |
 
-[Ver la ficha completa](personajes/jeff-bezos.md), con lo que no se copia y los mitos. [Cómo charla](charlas/jeff-bezos.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/jeff-bezos.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/jeff-bezos.md).
 
 </details>
 
@@ -360,7 +359,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | 🟡 | **Salir a buscar al que falta** | Cuando alguien del grupo se fue apagando o dejó de aparecer y todos siguen como si nada. |
 | 🟡 | **Un caso y una pregunta** | Cuando ya explicaste lo mismo varias veces y te discuten la definición. |
 
-[Ver la ficha completa](personajes/jesus.md), con lo que no se copia y los mitos. [Cómo charla](charlas/jesus.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/jesus.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/jesus.md).
 
 </details>
 
@@ -373,7 +372,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | 🟡 | **Reconocer el camino antes** | Cuando vas a mover a todos a algo nuevo: una mudanza, un sistema, un proceso. |
 | 🟡 | **Caminos separados, un punto de encuentro** | Cuando varios equipos avanzan en paralelo y todo tiene que juntarse un día. |
 
-[Ver la ficha completa](personajes/jose-de-san-martin.md), con lo que no se copia y los mitos. [Cómo charla](charlas/jose-de-san-martin.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/jose-de-san-martin.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/jose-de-san-martin.md).
 
 </details>
 
@@ -386,7 +385,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Buscar formas en las manchas** | Cuando necesitás ideas y estás en blanco. |
 | ✅ | **Preguntas con nombre** | Cuando te falta saber algo puntual y seguro alguien ya lo resolvió. |
 
-[Ver la ficha completa](personajes/leonardo-da-vinci.md), con lo que no se copia y los mitos. [Cómo charla](charlas/leonardo-da-vinci.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/leonardo-da-vinci.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/leonardo-da-vinci.md).
 
 </details>
 
@@ -399,7 +398,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **El hecho, sin lo que le agregás** | Cuando te llega una mala noticia o una crítica y la cabeza ya armó lo peor. |
 | ✅ | **Una cosa buena de cada uno** | Cuando estás desanimado con tu equipo y solo les ves los defectos. |
 
-[Ver la ficha completa](personajes/marco-aurelio.md), con lo que no se copia y los mitos. [Cómo charla](charlas/marco-aurelio.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/marco-aurelio.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/marco-aurelio.md).
 
 </details>
 
@@ -412,7 +411,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Armar la versión limpia y comparar** | Cuando algo da un resultado raro y no sabés qué lo causa. |
 | 🟡 | **Llevar la herramienta al problema** | Cuando tenés una solución que funciona, pero la gente que la necesita no llega a ella. |
 
-[Ver la ficha completa](personajes/marie-curie.md), con lo que no se copia y los mitos. [Cómo charla](charlas/marie-curie.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/marie-curie.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/marie-curie.md).
 
 </details>
 
@@ -427,7 +426,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Usar lo que te frena** | Cuando ya probaste de todo para sacarte de encima una molestia y sigue ahí. |
 | ✅ | **De dónde salió esa idea** | Cuando de golpe te agarró un malhumor o unas ganas enormes de algo, y no sabés de dónde vino. |
 
-[Ver la ficha completa](personajes/nikola-tesla.md), con lo que no se copia y los mitos. [Cómo charla](charlas/nikola-tesla.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/nikola-tesla.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/nikola-tesla.md).
 
 </details>
 
@@ -441,7 +440,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | 🟡 | **Enseñar para que no vuelva** | Cuando mucha gente distinta te trae el mismo problema y se evitaría si supiera algo básico. |
 | ✅ | **Comparar aunque no te convenga** | Cuando te piden consejo y una de las opciones es justo la que vendés vos. |
 
-[Ver la ficha completa](personajes/rene-favaloro.md), con lo que no se copia y los mitos. [Cómo charla](charlas/rene-favaloro.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/rene-favaloro.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/rene-favaloro.md).
 
 </details>
 
@@ -454,7 +453,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | 🟡 | **Reordenar el equipo según el problema** | Cuando cambió el objetivo y el equipo sigue organizado para el anterior. |
 | 🟡 | **Un segundo camino abierto** | Cuando todo depende de que una sola cosa salga bien: un proveedor, un cliente, una herramienta. |
 
-[Ver la ficha completa](personajes/robert-oppenheimer.md), con lo que no se copia y los mitos. [Cómo charla](charlas/robert-oppenheimer.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/robert-oppenheimer.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/robert-oppenheimer.md).
 
 </details>
 
@@ -471,7 +470,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | 🟡 | **Un responsable con nombre** | Cuando algo es de todos y no lo hace nadie, o una reunión termina sin dueños. |
 | 🟡 | **Demo concreta** | Cuando una discusión sobre un producto o diseño gira en el aire. |
 
-[Ver la ficha completa](personajes/steve-jobs.md), con lo que no se copia y los mitos. [Cómo charla](charlas/steve-jobs.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/steve-jobs.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/steve-jobs.md).
 
 </details>
 
@@ -485,7 +484,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | ✅ | **Una forma común, para mejorarla** | Cuando cada uno hace la misma tarea a su manera y no se sabe cuál anda mejor. |
 | ✅ | **Hacer solo lo que pide el que sigue** | Cuando hay mucho empezado, poco terminado y todo se junta esperando al que sigue. |
 
-[Ver la ficha completa](personajes/taiichi-ohno.md), con lo que no se copia y los mitos. [Cómo charla](charlas/taiichi-ohno.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/taiichi-ohno.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/taiichi-ohno.md).
 
 </details>
 
@@ -499,7 +498,7 @@ Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te
 | 🟡 | **Algo que llame desde lejos** | Cuando la gente entra a tu web, tu local o tu evento y se va sin llegar a lo bueno. |
 | ✅ | **Nunca está terminado** | Cuando algo ya salió y gusta, y hace meses que nadie lo toca. |
 
-[Ver la ficha completa](personajes/walt-disney.md), con lo que no se copia y los mitos. [Cómo charla](charlas/walt-disney.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/walt-disney.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/walt-disney.md).
 
 </details>
 
@@ -517,7 +516,7 @@ Cada escena va con un caso real que la respalda: la prueba es el caso, no la esc
 | 🎭 | **Ir tachando explicaciones** | Cuando hay varias explicaciones posibles y no podés repetir lo que pasó para ver cuál es. |
 | 🎭 | **Contárselo a otro desde el principio** | Cuando le diste mil vueltas a un problema vos solo y estás trabado. |
 
-[Ver la ficha completa](personajes/sherlock-holmes.md), con lo que no se copia y los mitos. [Cómo charla](charlas/sherlock-holmes.md).
+[Ver la ficha completa](skills/metodologias-iconicas/personajes/sherlock-holmes.md), con lo que no se copia y los mitos. [Cómo charla](skills/metodologias-iconicas/charlas/sherlock-holmes.md).
 
 </details>
 <!-- metodos:fin -->
@@ -526,7 +525,7 @@ Cada escena va con un caso real que la respalda: la prueba es el caso, no la esc
 
 La skill viene en blanco, sin datos de ninguna empresa. Si querés respuestas a tu medida, contale una vez de tu trabajo:
 
-1. Copiá [`contexto.ejemplo.md`](contexto.ejemplo.md) como `contexto.md`.
+1. Copiá [`contexto.ejemplo.md`](skills/metodologias-iconicas/contexto.ejemplo.md) como `contexto.md`.
 2. Completá lo que quieras y dejá vacío el resto.
 
 Git ignora ese archivo, así que no se sube con un commit normal. Si armás un ZIP con él adentro, no lo compartas. Tampoco guardes ahí claves, montos ni datos de clientes.
@@ -535,7 +534,7 @@ Git ignora ese archivo, así que no se sube con un commit normal. Si armás un Z
 
 - La skill no junta ni manda datos tuyos. Son archivos de texto que lee tu IA, y lo que charlás queda en la IA que uses, con las reglas de esa IA.
 - Lee `contexto.md` solo si vos lo creaste. Queda en tu carpeta.
-- El único programa es [`scripts/armar.py`](scripts/armar.py). Corre cuando sumás o cambiás un personaje, escribe en la carpeta de la skill y no usa internet.
+- El único programa es [`scripts/armar.py`](skills/metodologias-iconicas/scripts/armar.py). Corre cuando sumás o cambiás un personaje, escribe en la carpeta de la skill y no usa internet.
 - Los personajes son de IA. Las personas y marcas que nombramos no participan ni avalan esto.
 - Lo que digan de salud, leyes o plata no reemplaza a un profesional.
 
@@ -557,31 +556,31 @@ Git ignora ese archivo, así que no se sube con un commit normal. Si armás un Z
 
 Pedíselo a tu IA con la skill puesta: «sumá a Ada Lovelace». Busca las fuentes, te muestra la lista de métodos y escribe los archivos cuando le das el sí.
 
-Si preferís hacerlo a mano, los siete pasos están en [`sumar-un-personaje.md`](referencias/sumar-un-personaje.md). Este comando te deja los dos archivos listos para completar:
+Si preferís hacerlo a mano, los siete pasos están en [`sumar-un-personaje.md`](skills/metodologias-iconicas/referencias/sumar-un-personaje.md). Este comando te deja los dos archivos listos para completar:
 
 ```sh
-python scripts/armar.py --nuevo ada-lovelace
+python skills/metodologias-iconicas/scripts/armar.py --nuevo ada-lovelace
 ```
 
-Con `python scripts/armar.py` se revisa todo y se actualizan las listas. Si querés que entre en este repo, mirá [cómo colaborar](CONTRIBUTING.md).
+Con `python skills/metodologias-iconicas/scripts/armar.py` se revisa todo y se actualizan las listas. Si querés que entre en este repo, mirá [cómo colaborar](CONTRIBUTING.md).
 
 <details>
 <summary><strong>Qué hay en cada archivo</strong></summary>
 
 | Archivo | Para qué |
 | --- | --- |
-| [`SKILL.md`](SKILL.md) | Lo que la IA lee siempre: qué archivo abrir y las reglas que no se tocan |
-| [`referencias/`](referencias) | Cómo charlar, cómo trabajar, cómo usar un método y cómo sumar a alguien |
-| [`charlas/`](charlas) | La voz de cada uno: `.json` para editar, `.md` para leer |
-| [`personajes/`](personajes) | Los métodos de cada uno, con sus fuentes: `.json` para editar, `.md` para leer |
-| [`indice.md`](indice.md) | Todos los métodos y mitos en una página. [`indice.json`](indice.json) tiene los métodos para un programa |
-| [`novedades.json`](novedades.json) | Lo nuevo, con fecha y fuente. De ahí sale [`NOVEDADES.md`](NOVEDADES.md) |
+| [`SKILL.md`](skills/metodologias-iconicas/SKILL.md) | Lo que la IA lee siempre: qué archivo abrir y las reglas que no se tocan |
+| [`referencias/`](skills/metodologias-iconicas/referencias) | Cómo charlar, cómo trabajar, cómo usar un método y cómo sumar a alguien |
+| [`charlas/`](skills/metodologias-iconicas/charlas) | La voz de cada uno: `.json` para editar, `.md` para leer |
+| [`personajes/`](skills/metodologias-iconicas/personajes) | Los métodos de cada uno, con sus fuentes: `.json` para editar, `.md` para leer |
+| [`indice.md`](skills/metodologias-iconicas/indice.md) | Todos los métodos y mitos en una página. [`indice.json`](skills/metodologias-iconicas/indice.json) tiene los métodos para un programa |
+| [`novedades.json`](skills/metodologias-iconicas/novedades.json) | Lo nuevo, con fecha y fuente. De ahí sale [`NOVEDADES.md`](NOVEDADES.md) |
 | [`.claude-plugin/`](.claude-plugin) | Lo que necesita Claude Code para instalarla como plugin |
-| [`plantillas/`](plantillas) | Los archivos vacíos de un personaje nuevo |
-| [`esquema.json`](esquema.json) | Los campos que tiene que llevar cada archivo |
-| [`contexto.ejemplo.md`](contexto.ejemplo.md) | La plantilla vacía de tu contexto |
+| [`plantillas/`](skills/metodologias-iconicas/plantillas) | Los archivos vacíos de un personaje nuevo |
+| [`esquema.json`](skills/metodologias-iconicas/esquema.json) | Los campos que tiene que llevar cada archivo |
+| [`contexto.ejemplo.md`](skills/metodologias-iconicas/contexto.ejemplo.md) | La plantilla vacía de tu contexto |
 | [`ejemplos/`](ejemplos/README.md) | Trabajos y charlas con los personajes, y 19 pedidos de métodos |
-| [`scripts/armar.py`](scripts/armar.py) | Revisa y arma. Necesita Python 3.9 o posterior, nada más |
+| [`scripts/armar.py`](skills/metodologias-iconicas/scripts/armar.py) | Revisa y arma. Necesita Python 3.9 o posterior, nada más |
 
 </details>
 

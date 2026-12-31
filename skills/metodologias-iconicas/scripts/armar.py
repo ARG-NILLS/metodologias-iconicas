@@ -14,6 +14,9 @@ from datetime import date
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
+EN_REPO = "skills/metodologias-iconicas/"
+# El repo que rodea a la skill, con las portadas. Si instalaron solo la skill, no está.
+REPO = next((r for r in [RAIZ.parents[1]] if (r / ".claude-plugin" / "plugin.json").exists() and r / "skills" / RAIZ.name == RAIZ), None)
 MARCA = {"confirmado": "✅ Confirmado", "terceros": "🟡 Terceros", "ficcion": "🎭 Ficción"}
 BLOQUE = "<!-- {}:inicio -->\n", "<!-- {}:fin -->"
 TIPOS = {"object": dict, "array": list, "string": str, "boolean": bool}
@@ -241,8 +244,8 @@ def bloque(p, charla):
     filas = [[MARCA[m["certeza"]][0], f"**{m['metodo']}**", m["cuando_usarlo"]] for m in p["metodos"]]
     return "\n".join([f"<details>\n<summary>{p['emoji']} <strong>{p['persona']}</strong> · {len(filas)} método{'' if len(filas) == 1 else 's'}</summary>", "",
                       *tabla(["", "Método", "Cuándo usarlo"], filas), "",
-                      f"[Ver la ficha completa](personajes/{p['slug']}.md), con lo que no se copia y los mitos."
-                      + (f" [Cómo charla](charlas/{p['slug']}.md)." if charla else ""), "", "</details>", ""])
+                      f"[Ver la ficha completa]({EN_REPO}personajes/{p['slug']}.md), con lo que no se copia y los mitos."
+                      + (f" [Cómo charla]({EN_REPO}charlas/{p['slug']}.md)." if charla else ""), "", "</details>", ""])
 
 
 def nuevo(slug, ficcion):
@@ -357,7 +360,8 @@ def main():
                     fallas.append(f"novedades.json: {slug} está vivo y falta su fecha en «revisado»")
                 elif (date.today() - date.fromisoformat(mirado)).days > DIAS_SIN_MIRAR:
                     print(f"⚠️ {slug}: está vivo y no se miran sus novedades desde el {fecha_corta(mirado)}")
-        salidas[RAIZ / "NOVEDADES.md"] = novedades_md(novedades, emoji_de)
+        if REPO:
+            salidas[REPO / "NOVEDADES.md"] = novedades_md(novedades, emoji_de)
     salidas[RAIZ / "indice.json"] = json.dumps(
         {"skill": "metodologias-iconicas", "personajes": personajes}, ensure_ascii=False, indent=2) + "\n"
     salidas[RAIZ / "indice.md"] = indice_md(sorted(lista, key=es_ficcion))
@@ -369,7 +373,10 @@ def main():
     en_ingles = " · ".join(f"{p['emoji']} {p.get('persona_en', p['persona'])}" for p in sorted(lista, key=es_ficcion)) + "\n"
     for nombre, partes in {"README.md": {"personajes": quienes, "novedades": ultimas, "metodos": metodos}, "README.en.md": {"personajes": en_ingles},
                            "SKILL.md": {"personajes": quienes}}.items():
-        texto = (RAIZ / nombre).read_text(encoding="utf-8")
+        base = RAIZ if nombre == "SKILL.md" else REPO
+        if not base:
+            continue
+        texto = (base / nombre).read_text(encoding="utf-8")
         for bloque_, contenido in partes.items():
             texto = poner(texto, bloque_, contenido)
         if nombre == "SKILL.md":
@@ -377,15 +384,15 @@ def main():
             if largo > 1024:
                 fallas.append(f"SKILL.md: la descripción tiene {largo} caracteres y el máximo es 1024: acortala")
             version = re.search(r'version: "([^"]+)"', texto).group(1)
-            if leer(RAIZ / ".claude-plugin" / "plugin.json")["version"] != version:
+            if REPO and leer(REPO / ".claude-plugin" / "plugin.json")["version"] != version:
                 fallas.append(f".claude-plugin/plugin.json: la versión no es {version}, la de SKILL.md")
-        salidas[RAIZ / nombre] = texto
+        salidas[base / nombre] = texto
     if not fallas:
         for ruta, texto in salidas.items():
             if not revisar:
                 ruta.write_text(texto, encoding="utf-8", newline="\n")
             elif not ruta.exists() or ruta.read_text(encoding="utf-8") != texto:
-                fallas.append(f"{ruta.relative_to(RAIZ)}: está desactualizado, corré scripts/armar.py")
+                fallas.append(f"{ruta.name}: está desactualizado, corré scripts/armar.py")
     fallas += [f"{x.relative_to(RAIZ).as_posix()}: sobra, no tiene su .json" for d in ("personajes", "charlas")
                for x in sorted((RAIZ / d).glob("*.md")) if not x.with_suffix(".json").exists()]
     sin_completar = {}
