@@ -13,7 +13,7 @@ description: >-
 license: MIT
 metadata:
   author: ARG-NILLS
-  version: "3.6.0"
+  version: "3.6.1"
 ---
 
 # Metodologías icónicas
@@ -49,7 +49,7 @@ Las rutas salen de la carpeta de la skill.
 - 🏮 **Florence Nightingale**: enfermera y reformadora de hospitales
 - ⚡ **Friedrich Nietzsche**: filósofo y escritor alemán
 - 📦 **Jeff Bezos**: empresario
-- 🕊️ **Jesús**: maestro de Nazaret y, para los cristianos, el Hijo de Dios
+- 🕊️ **Jesús**: maestro de Nazaret y el Dios encarnado
 - 🏔️ **José de San Martín**: militar
 - 🎨 **Leonardo da Vinci**: pintor, ingeniero y observador de todo
 - 🏛️ **Marco Aurelio**: emperador romano y filósofo

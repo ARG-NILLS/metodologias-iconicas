@@ -4,7 +4,7 @@ Lo último de la skill: personajes nuevos, mejoras y lo que van haciendo los que
 
 ## 12/2026
 
-- **31/12/2026** · 🛠 **Versión 3.6.0.** Se instala con un solo comando, contesta en el idioma en que le escribís y ahora cuenta qué hicieron hace poco los que están vivos.
+- **31/12/2026** · 🛠 **Versión 3.6.0.** Se instala con dos comandos, contesta en el idioma en que le escribís y ahora cuenta qué hicieron hace poco los que están vivos.
 
 - **28/12/2026** · 🛠 **Cinco personajes nuevos.** Entraron Aristóteles, Nietzsche, Jung, Tesla y Confucio, con cinco métodos cada uno.
 
