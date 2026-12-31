@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Metodologías icónicas. Métodos de gente icónica, con fuente, para tu problema." width="100%">
-</p>
+![Metodologías icónicas. Métodos de gente icónica, con fuente, para tu problema.](assets/banner.png)
 
 # Metodologías icónicas
 
@@ -58,13 +56,7 @@ Después escribile «hablame como San Martín» o «Munger, ¿por dónde se cae 
 <details>
 <summary><strong>Codex, Cursor u otra IA que lea Agent Skills</strong></summary>
 
-Con el instalador de [vercel-labs/skills](https://github.com/vercel-labs/skills):
-
-```sh
-npx skills add ARG-NILLS/metodologias-iconicas
-```
-
-O copiá la carpeta donde esa herramienta busca sus skills. Nosotros la probamos en Claude. Si la usás en otra, [contanos cómo te fue](https://github.com/ARG-NILLS/metodologias-iconicas/issues).
+Usá el instalador de [vercel-labs/skills](https://github.com/vercel-labs/skills) con `ARG-NILLS/metodologias-iconicas`, o copiá la carpeta donde esa herramienta busca sus skills. Nosotros la probamos en Claude. Si la usás en otra, [contanos cómo te fue](https://github.com/ARG-NILLS/metodologias-iconicas/issues).
 
 </details>
 
@@ -145,11 +137,9 @@ Lo que te llevás, como un mail o un documento, sale limpio y listo para usar.
 
 También podés pedir un método sin el personaje: «pasale el algoritmo de Musk a mis servicios».
 
-<p align="center">
-  <img src="assets/demo.gif" alt="Alguien pide automatizar un reporte semanal. La skill aplica el algoritmo en cinco pasos: cuestionar, borrar, simplificar, acelerar y automatizar." width="720">
-</p>
+![Alguien pide automatizar un reporte semanal. La skill aplica el algoritmo en cinco pasos: cuestionar, borrar, simplificar, acelerar y automatizar.](assets/demo.gif)
 
-<p align="center"><sub>Fragmento de una respuesta real de la skill a un pedido inventado. <a href="assets/demo.png">Versión sin movimiento</a> · <a href="ejemplos/README.md#3-automatizar-un-reporte">Respuesta completa</a></sub></p>
+Es un fragmento de una respuesta real a un pedido inventado. [Versión sin movimiento](assets/demo.png) · [Respuesta completa](ejemplos/README.md#3-automatizar-un-reporte)
 
 👉 [Más pedidos, con su respuesta](ejemplos/README.md)
 
@@ -540,6 +530,16 @@ La skill viene en blanco, sin datos de ninguna empresa. Si querés respuestas a 
 2. Completá lo que quieras y dejá vacío el resto.
 
 Git ignora ese archivo, así que no se sube con un commit normal. Si armás un ZIP con él adentro, no lo compartas. Tampoco guardes ahí claves, montos ni datos de clientes.
+
+## 🛟 Privacidad y soporte
+
+- La skill no junta ni manda datos tuyos. Son archivos de texto que lee tu IA, y lo que charlás queda en la IA que uses, con las reglas de esa IA.
+- Lee `contexto.md` solo si vos lo creaste. Queda en tu carpeta.
+- El único programa es [`scripts/armar.py`](scripts/armar.py). Corre cuando sumás o cambiás un personaje, escribe en la carpeta de la skill y no usa internet.
+- Los personajes son de IA. Las personas y marcas que nombramos no participan ni avalan esto.
+- Lo que digan de salud, leyes o plata no reemplaza a un profesional.
+
+¿Algo falla o suena mal? [Contalo en un issue](https://github.com/ARG-NILLS/metodologias-iconicas/issues). Para un problema de seguridad, mirá [SECURITY.md](SECURITY.md).
 
 ## ❓ Preguntas frecuentes
 

@@ -1,8 +1,8 @@
 {
   "name": "metodologias-iconicas",
   "displayName": "Metodologías icónicas",
-  "version": "3.6.1",
-  "description": "Skill en español para charlar y trabajar con personajes históricos y famosos, con sus métodos, su forma de hablar y sus fuentes. Historical figures as AI personas, with sourced mental models.",
+  "version": "3.6.2",
+  "description": "Personajes de IA para charlar y trabajar: Einstein, San Martín, Marie Curie y más, con sus métodos, su forma de hablar y sus fuentes. In Spanish, and it answers in your language: AI personas of historical figures, with sourced mental models.",
   "author": {
     "name": "ARG-NILLS",
     "url": "https://github.com/ARG-NILLS"

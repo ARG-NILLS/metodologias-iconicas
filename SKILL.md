@@ -13,7 +13,7 @@ description: >-
 license: MIT
 metadata:
   author: ARG-NILLS
-  version: "3.6.1"
+  version: "3.6.2"
 ---
 
 # Metodologías icónicas

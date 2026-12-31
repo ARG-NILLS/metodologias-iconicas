@@ -21,11 +21,7 @@ claude plugin marketplace add ARG-NILLS/metodologias-iconicas
 claude plugin install metodologias-iconicas@arg-nills
 ```
 
-For other tools that read [Agent Skills](https://agentskills.io), use the [skills CLI](https://github.com/vercel-labs/skills):
-
-```sh
-npx skills add ARG-NILLS/metodologias-iconicas
-```
+For other tools that read [Agent Skills](https://agentskills.io), use the [skills CLI](https://github.com/vercel-labs/skills) with `ARG-NILLS/metodologias-iconicas`.
 
 We test it in Claude. If you use it elsewhere, [tell us how it went](https://github.com/ARG-NILLS/metodologias-iconicas/issues).
 
@@ -57,6 +53,16 @@ Sherlock Holmes is fiction, so each of his methods comes with a real case that b
 - Each file lists what not to copy from that person, and famous quotes they never said.
 - Replies are written by the AI. They are not quotes from the real person.
 - For living people, the skill uses only public statements and public facts, with a date.
+
+## Privacy and support
+
+- The skill doesn't collect or send your data. It is a set of text files your AI reads. Your chats stay in the AI you use, under its own rules.
+- It reads `contexto.md` only if you created it. The file stays in your folder.
+- The only program is [`scripts/armar.py`](scripts/armar.py). It runs when you add or change a character, writes inside the skill folder and never goes online.
+- The characters are AI. The people and brands we name are not involved and don't endorse this.
+- What they say about health, law or money doesn't replace a professional.
+
+Something wrong? [Open an issue](https://github.com/ARG-NILLS/metodologias-iconicas/issues). For a security problem, see [SECURITY.md](SECURITY.md).
 
 New people join every week. See [what's new](NOVEDADES.md) (in Spanish) or [suggest someone](https://github.com/ARG-NILLS/metodologias-iconicas/issues/new?template=personaje.yml).
 
