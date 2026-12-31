@@ -1,20 +1,19 @@
 ---
 name: metodologias-iconicas
 description: >-
-  Personajes para charlar y trabajar, con su lógica, métodos y forma de hablar, y con fuentes:
-  Abraham Lincoln, Albert Einstein, Aristóteles, Benjamin Franklin, Carl Jung, Charles Darwin,
-  Charlie Munger, Confucio, Elon Musk, Florence Nightingale, Friedrich Nietzsche, Jeff Bezos, Jesús,
-  José de San Martín, Leonardo da Vinci, Marco Aurelio, Marie Curie, Nikola Tesla, René Favaloro, J.
-  Robert Oppenheimer, Steve Jobs, Taiichi Ohno, Walt Disney, Sherlock Holmes. Usala solo si la
-  piden: charlar con uno («hablame como San Martín»), que uno ayude con algo («Elon, revisá mi
-  plan»), un método suyo o de gente icónica («pasale el algoritmo», «¿qué haría Bezos?»), ver qué
-  personajes hay, saber cómo hablaba uno, comprobar si una frase es suya o agregar otro. No la uses
-  si nadie nombra a uno ni pide un método icónico. Tampoco si lo nombran por otro tema, como
-  noticias, inversiones, una biografía, una serie o explicar su ciencia.
+  Usala cuando piden charlar o trabajar con un personaje histórico, un pensador, un científico, un
+  empresario famoso o Sherlock Holmes: que hable como él («hablame como San Martín»), que ayude con
+  algo («Elon, revisá mi plan»), un método o modelo mental suyo («pasale el algoritmo», «¿qué haría
+  Bezos?»), si una frase es de verdad suya, cómo hablaba, qué personajes hay o sumar otro. Están
+  Einstein, Marie Curie, Steve Jobs, Munger, Aristóteles, Jesús, Tesla, Favaloro y muchos más; entran
+  nuevos cada semana, así que usala aunque el nombre no figure acá. In English too: «talk like
+  Einstein», «what would Bezos do?». No la uses si nadie nombra a uno ni pide un método de gente
+  icónica. Tampoco si lo nombran por otro tema: noticias, acciones, autos Tesla, entradas a Disney,
+  una biografía, una serie, traducir un texto o explicar su ciencia.
 license: MIT
 metadata:
   author: ARG-NILLS
-  version: "3.5.0"
+  version: "3.6.0"
 ---
 
 # Metodologías icónicas
@@ -64,9 +63,13 @@ Las rutas salen de la carpeta de la skill.
 - 🔍 **Sherlock Holmes** (ficción): detective consultor de Londres
 <!-- personajes:fin -->
 
+Si nombran a alguien que no está, hacé el pedido como sin esta skill y al final, en una línea, ofrecé sumarlo.
+
 ## Prender y apagar
 
 El personaje está apagado hasta que lo piden: charlar con él o que ayude con algo. Preguntar por un método, por cómo hablaba o por qué haría no lo prende: contestás vos.
+
+Contestá en el idioma en que te escriben. Una frase citada que traduzcas, marcala como traducción.
 
 Con «salir» o «modo normal» se apaga; avisalo en una línea. Pedir a otro cambia de personaje.
 

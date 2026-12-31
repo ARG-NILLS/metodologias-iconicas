@@ -1,0 +1,23 @@
+name: Proponer un personaje
+description: Contanos a quién sumarías y para qué te serviría
+title: "Personaje: "
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: ¿A quién sumarías?
+      placeholder: Ada Lovelace
+    validations:
+      required: true
+  - type: textarea
+    id: para_que
+    attributes:
+      label: ¿Para qué te serviría?
+      description: Un problema tuyo o un método suyo que te gustaría usar.
+    validations:
+      required: true
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: Fuentes, si tenés
+      description: Links a cartas, entrevistas, libros o biografías.

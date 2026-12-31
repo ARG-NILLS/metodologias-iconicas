@@ -18,6 +18,9 @@
     "persona": {
       "type": "string"
     },
+    "persona_en": {
+      "type": "string"
+    },
     "emoji": {
       "type": "string"
     },
@@ -638,6 +641,80 @@
               "type": "string"
             }
           }
+        }
+      }
+    },
+    "novedades": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "revisado",
+        "novedades"
+      ],
+      "properties": {
+        "revisado": {
+          "type": "object"
+        },
+        "novedades": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/novedad"
+          }
+        }
+      }
+    },
+    "novedad": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fecha",
+        "tipo",
+        "titulo",
+        "que"
+      ],
+      "properties": {
+        "fecha": {
+          "type": "string"
+        },
+        "tipo": {
+          "enum": [
+            "personaje",
+            "persona_viva",
+            "skill"
+          ]
+        },
+        "slug": {
+          "type": "string"
+        },
+        "titulo": {
+          "type": "string"
+        },
+        "que": {
+          "type": "string"
+        },
+        "fuente": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "titulo",
+            "url",
+            "fecha"
+          ],
+          "properties": {
+            "titulo": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "fecha": {
+              "type": "string"
+            }
+          }
+        },
+        "aclaracion": {
+          "type": "string"
         }
       }
     }

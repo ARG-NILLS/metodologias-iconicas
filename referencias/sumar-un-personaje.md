@@ -65,7 +65,9 @@ Con `--ficcion` si es inventado. Crea `personajes/<slug>.json` y `charlas/<slug>
 python scripts/armar.py
 ```
 
-Avisa qué falta y arma los `.md`, los índices, las listas del README y la descripción de `SKILL.md`, que no puede pasar de 1024 caracteres. Si se pasa, acortá en `SKILL.md` lo que viene después de los nombres. Corregí y repetí hasta que no marque nada. No puede saber si la fuente dice eso: esa parte la mirás vos.
+Avisa qué falta y arma los `.md`, los índices, `NOVEDADES.md` y las listas de los README y de `SKILL.md`. La descripción de `SKILL.md` no se toca: no nombra a todos, así no se llena. Corregí y repetí hasta que no marque nada. No puede saber si la fuente dice eso: esa parte la mirás vos.
+
+Antes de correrlo, sumá arriba de todo en `novedades.json` una entrada de tipo `personaje`, con su `slug`. Si el nombre cambia en inglés, poné `persona_en` en la ficha, como `Aristotle`.
 
 ## 7. Que suene distinto
 
@@ -76,7 +78,11 @@ Avisa qué falta y arma los `.md`, los índices, las listas del README y la desc
 
 Si no acierta, corregí `forma` y `muestras`, no los adornos.
 
+## Los que están vivos
+
+Una vez por mes, buscá qué hicieron en público y sumalo a `novedades.json` con tipo `persona_viva`: fecha, qué pasó y fuente. Van hechos de su trabajo, abiertos en la página y contados sin adornos. Quedan afuera su vida privada, los rumores, lo que «planea» hacer y las opiniones, que van en `opiniones` de su charla. Si algo lo dijo la persona y nadie lo comprobó, eso va en `aclaracion`. Aunque no haya nada nuevo, actualizá su fecha en `revisado`. A los 30 días, `armar.py` avisa. La charla muestra las cinco últimas.
+
 ## Cambiar o sacar
 
 - **Otro nombre o emoji:** editá `persona` o `emoji` en la ficha y corré `armar.py`.
-- **Sacarlo:** borrá sus dos `.json` y sus dos `.md` y corré `armar.py`.
+- **Sacarlo:** borrá sus dos `.json`, sus dos `.md` y sus entradas de `novedades.json`, y corré `armar.py`.

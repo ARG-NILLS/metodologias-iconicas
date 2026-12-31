@@ -1,6 +1,6 @@
 """Revisa las fichas y arma los archivos que salen de ellas.
 
-  python scripts/armar.py            regenera personajes/*.md, charlas/*.md, indice.json, indice.md y las listas de README y SKILL
+  python scripts/armar.py            regenera personajes/*.md, charlas/*.md, indice.json, indice.md, NOVEDADES.md y las listas de los README y SKILL
   python scripts/armar.py --revisar  no escribe nada: avisa si algo no coincide
   python scripts/armar.py --nuevo ada-lovelace             crea su ficha y su charla vacías, para completar
   python scripts/armar.py --nuevo ada-lovelace --ficcion   lo mismo, para un personaje inventado
@@ -10,7 +10,7 @@ Solo usa la biblioteca estándar de Python 3.9 o posterior.
 import json
 import re
 import sys
-import textwrap
+from datetime import date
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -84,14 +84,54 @@ def poner(texto, nombre, contenido):
     return antes + inicio + contenido + fin + resto.split(fin)[1]
 
 
-def describir(texto, lista):
-    """Pone los nombres en la descripción de SKILL.md, entre «con fuentes:» y «Usala solo»."""
-    nombres = [p["persona"] + (f" ({p['apodo']})" if "apodo" in p else "") for p in lista]
-    antes, resto = texto.split("description: >-\n", 1)
-    viejo, resto = resto.split("\nlicense:", 1)
-    d = " ".join(viejo.split())
-    d = d[:d.index("con fuentes:")] + "con fuentes: " + ", ".join(nombres) + ". " + d[d.index("Usala solo"):]
-    return antes + "description: >-\n" + textwrap.fill(d, 100, initial_indent="  ", subsequent_indent="  ", break_long_words=False, break_on_hyphens=False) + "\nlicense:" + resto, len(d)
+def largo_descripcion(texto):
+    """Cuánto mide la descripción de SKILL.md. Es fija: no nombra a todos, así no crece con cada personaje."""
+    return len(" ".join(texto.split("description: >-\n", 1)[1].split("\nlicense:", 1)[0].split()))
+
+
+TITULOS = {"personaje": "Personaje nuevo", "persona_viva": "Qué pasó con alguien que está vivo", "skill": "Mejora"}
+DIAS_SIN_MIRAR = 30
+
+
+def errores_novedades(n, personajes, charlas):
+    """Cada novedad lleva fecha, y si habla de una persona viva, fuente."""
+    lista = []
+    for x in n["novedades"]:
+        donde = f"novedades.json: «{x['titulo']}»"
+        if x["fecha"] > date.today().isoformat():
+            lista.append(f"{donde}: la fecha es futura")
+        if x["tipo"] != "skill" and x.get("slug") not in personajes:
+            lista.append(f"{donde}: no existe el personaje «{x.get('slug')}»")
+        if x["tipo"] == "persona_viva":
+            if "fuente" not in x:
+                lista.append(f"{donde}: sin fuente no va")
+            if x.get("slug") in charlas and not charlas[x["slug"]]["vive"]:
+                lista.append(f"{donde}: esa persona no está viva")
+    fechas = [x["fecha"] for x in n["novedades"]]
+    if fechas != sorted(fechas, reverse=True):
+        lista.append("novedades.json: van de la más nueva a la más vieja")
+    return lista
+
+
+def fecha_corta(f):
+    return f"{int(f[8:])}/{int(f[5:7])}/{f[:4]}"
+
+
+def linea_novedad(x, emojis):
+    quien = f"{emojis[x['slug']]} " if "slug" in x else "🛠 "
+    fuente = f" [Fuente]({x['fuente']['url']})" if "fuente" in x else ""
+    return f"- **{fecha_corta(x['fecha'])}** · {quien}**{x['titulo']}.** {x['que']}{' ' + x['aclaracion'] if 'aclaracion' in x else ''}{fuente}"
+
+
+def novedades_md(n, emojis):
+    s = ["# Novedades", "", "Lo último de la skill: personajes nuevos, mejoras y lo que van haciendo los que están vivos.", ""]
+    mes = ""
+    for x in n["novedades"]:
+        if x["fecha"][:7] != mes:
+            mes = x["fecha"][:7]
+            s += [f"## {int(mes[5:])}/{mes[:4]}", ""]
+        s += [linea_novedad(x, emojis), ""]
+    return "\n".join(s).rstrip() + "\n"
 
 
 def ficha_md(p):
@@ -140,7 +180,7 @@ OPINA = {"plata": "Plata", "trabajo": "Trabajo", "gente": "La gente", "familia":
          "arte": "Arte", "colegas": "Colegas", "poder": "Mandar", "politica_de_su_epoca": "Política de su época", "fracaso": "Los errores"}
 
 
-def charla_md(c, p):
+def charla_md(c, p, recientes=()):
     marca = {**MARCA, "inferencia": "💭 Inferencia nuestra", "propia": "✍️ Escrita por nosotros"}
     fuentes = []
 
@@ -169,6 +209,8 @@ def charla_md(c, p):
         *[f"- **{r['tipo'].replace('caracter', 'carácter').capitalize()}:** {r['en_la_charla']} *Qué se sabe:* {r['que']} {marca[r['certeza']][0]}{nota(r)}" for r in c["rasgos"]], "",
         "## Qué piensa", "", "Son opiniones suyas: las dice como propias, con otras palabras, y las discute.", "",
         *[f"- **{OPINA[o['tema']]}:** {o['que']} {marca[o['certeza']][0]}{nota(o)}" for o in c["opiniones"]], "",
+        *(["## Qué pasó hace poco", "", "Hechos públicos, con su fecha. Los cuenta con sus palabras y solo si vienen a cuento, sin sumar motivos, opiniones ni planes.", "",
+           *[f"- {fecha_corta(x['fecha'])}: {x['que']}{nota(x)}" + (f" Esto no lo dice el personaje: si hace falta, sumalo vos aparte. {x['aclaracion']}" if "aclaracion" in x else "") for x in recientes], ""] if recientes else []),
         "## Lo que puede contar de su vida", "", *[f"- {t}\n" + "\n".join(f"  - {marca[d['certeza']][0]} {d['que']}{nota(d)}" for d in c["datos"] if d["tema"] == k)
           for k, t in TEMAS.items() if any(d["tema"] == k for d in c["datos"])], "",
         "## Saludo, verdad y despedida", "", "Pautas nuestras, no frases para copiar.", "",
@@ -300,6 +342,22 @@ def main():
             **({"charla": f"charlas/{ruta.stem}.md"} if ruta.stem in charlas else {}),
             "metodos": [{c: m[c] for c in ("id", "metodo", "categoria", "certeza", "cuando_usarlo")} for m in p["metodos"]],
             "mitos": [f"{x['mito']}: {x['estado']}" for x in p["mitos"]]})
+    emoji_de = {p["slug"]: p["emoji"] for p in lista}
+    novedades = leer(RAIZ / "novedades.json")
+    malas = errores(novedades, esquema["$defs"]["novedades"], esquema["$defs"], "novedades.json")
+    malas = malas or errores_novedades(novedades, emoji_de, charlas)
+    fallas += malas
+    if not malas:
+        for slug, c in charlas.items():
+            if c["vive"] and slug in emoji_de:
+                recientes = [x for x in novedades["novedades"] if x["tipo"] == "persona_viva" and x["slug"] == slug][:5]
+                salidas[RAIZ / "charlas" / f"{slug}.md"] = charla_md(c, next(p for p in lista if p["slug"] == slug), recientes)
+                mirado = novedades["revisado"].get(slug)
+                if not mirado:
+                    fallas.append(f"novedades.json: {slug} está vivo y falta su fecha en «revisado»")
+                elif (date.today() - date.fromisoformat(mirado)).days > DIAS_SIN_MIRAR:
+                    print(f"⚠️ {slug}: está vivo y no se miran sus novedades desde el {fecha_corta(mirado)}")
+        salidas[RAIZ / "NOVEDADES.md"] = novedades_md(novedades, emoji_de)
     salidas[RAIZ / "indice.json"] = json.dumps(
         {"skill": "metodologias-iconicas", "personajes": personajes}, ensure_ascii=False, indent=2) + "\n"
     salidas[RAIZ / "indice.md"] = indice_md(sorted(lista, key=es_ficcion))
@@ -307,14 +365,20 @@ def main():
     metodos = "\n".join(
         [f"**{len(vistos)} métodos de {len(personajes)} personajes.** Tocá un nombre para ver los suyos.", "", *reales]
         + (["### 🎭 Personajes de ficción", "", "Cada escena va con un caso real que la respalda: la prueba es el caso, no la escena.", "", *ficcion] if ficcion else []))
-    for nombre, partes in {"README.md": {"personajes": quienes, "metodos": metodos}, "SKILL.md": {"personajes": quienes}}.items():
+    ultimas = "" if malas else "\n".join(linea_novedad(x, emoji_de) for x in novedades["novedades"][:4]) + "\n"
+    en_ingles = " · ".join(f"{p['emoji']} {p.get('persona_en', p['persona'])}" for p in sorted(lista, key=es_ficcion)) + "\n"
+    for nombre, partes in {"README.md": {"personajes": quienes, "novedades": ultimas, "metodos": metodos}, "README.en.md": {"personajes": en_ingles},
+                           "SKILL.md": {"personajes": quienes}}.items():
         texto = (RAIZ / nombre).read_text(encoding="utf-8")
         for bloque_, contenido in partes.items():
             texto = poner(texto, bloque_, contenido)
         if nombre == "SKILL.md":
-            texto, largo = describir(texto, sorted(lista, key=es_ficcion))
+            largo = largo_descripcion(texto)
             if largo > 1024:
-                fallas.append(f"SKILL.md: la descripción tiene {largo} caracteres y el máximo es 1024: acortá lo que viene después de los nombres")
+                fallas.append(f"SKILL.md: la descripción tiene {largo} caracteres y el máximo es 1024: acortala")
+            version = re.search(r'version: "([^"]+)"', texto).group(1)
+            if leer(RAIZ / ".claude-plugin" / "plugin.json")["version"] != version:
+                fallas.append(f".claude-plugin/plugin.json: la versión no es {version}, la de SKILL.md")
         salidas[RAIZ / nombre] = texto
     if not fallas:
         for ruta, texto in salidas.items():

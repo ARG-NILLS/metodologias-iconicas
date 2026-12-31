@@ -2,9 +2,99 @@
   <img src="assets/banner.png" alt="Metodologías icónicas. Métodos de gente icónica, con fuente, para tu problema." width="100%">
 </p>
 
-Sumá a Einstein, a San Martín o a Marie Curie a tu equipo. Con esta skill, tu IA puede hablar y trabajar como cualquiera de estos personajes. Cada uno razona a su manera, tiene sus métodos y su forma de hablar.
+# Metodologías icónicas
 
-Los armamos con cartas, entrevistas, biografías, los Evangelios en el caso de Jesús y los libros de Conan Doyle en el de Sherlock Holmes. Son personajes de IA, no las personas. Si los usás en una app tuya, contale a la gente que del otro lado hay una IA.
+**Una skill para charlar y trabajar con personajes históricos en tu IA.** Están Einstein, San Martín, Marie Curie, Steve Jobs y más de veinte en total. Cada uno trae sus métodos y modelos mentales, su forma de hablar y la fuente de cada cosa.
+
+[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-111111)](LICENSE) [![Formato Agent Skills](https://img.shields.io/badge/formato-Agent%20Skills-111111)](https://agentskills.io) [![Gratis](https://img.shields.io/badge/precio-gratis-111111)](LICENSE)
+
+**Español** · [English](README.en.md)
+
+[Instalar](#-instalar) · [Novedades](#-novedades) · [El equipo](#-el-equipo) · [Trabajar](#-trabajar) · [Charlar](#-charlar) · [Métodos](#-métodos) · [Preguntas](#-preguntas-frecuentes)
+
+Le escribimos «Elon, mi local de comidas tiene 64 platos en la carta y la cocina explota. Arreglalo». Esto es parte de lo que contestó:
+
+> 🚀 **Elon Musk:** El factor limitante no es la cocina, son los 64 platos. No compres otro horno ni tomes gente todavía: primero borrá. Objetivo: 24.
+>
+> **Esta noche**
+> - Sacá los 15 o 20 que menos salen. Alcanza con que el salón diga «hoy no está» y con pausarlos en las apps de delivery.
+> - Poné a alguien a anotar dónde se juntan las comandas: plancha, horno, fritura o armado. Esa es la estación que manda.
+>
+> […]
+>
+> **Cómo quedaría**
+>
+> 5 entradas, 15 principales y 4 postres. Cada ingrediente fresco tiene que aparecer en dos platos o más, y no más de un tercio de los principales puede pasar por la estación trabada.
+
+👉 [La respuesta completa](ejemplos/README.md#elon-achica-una-carta), con la planilla para decidir, el calendario y los textos para el equipo.
+
+## 📥 Instalar
+
+Pedíselo a tu IA, si puede instalar skills:
+
+```text
+Instalame esta skill: https://github.com/ARG-NILLS/metodologias-iconicas
+```
+
+O hacelo vos en Claude Code:
+
+```sh
+claude plugin marketplace add ARG-NILLS/metodologias-iconicas
+claude plugin install metodologias-iconicas@arg-nills
+```
+
+Después escribile «hablame como San Martín» o «Munger, ¿por dónde se cae este plan?». Si no nombrás a nadie ni pedís un método, la skill no se mete.
+
+<details>
+<summary><strong>Claude en la web o la app</strong></summary>
+
+1. Activá la ejecución de código en **Settings → Capabilities**. En una cuenta de equipo, lo hace quien la administra.
+2. Descargá el repo con **Code → Download ZIP** y descomprimilo.
+3. Cambiá el nombre de la carpeta a `metodologias-iconicas`, sin `-main`.
+4. Comprimí esa carpeta y subila como skill. Los pasos del menú están en la [ayuda de Claude](https://support.claude.com/en/articles/12512180-use-skills).
+
+</details>
+
+<details>
+<summary><strong>Codex, Cursor u otra IA que lea Agent Skills</strong></summary>
+
+Con el instalador de [vercel-labs/skills](https://github.com/vercel-labs/skills):
+
+```sh
+npx skills add ARG-NILLS/metodologias-iconicas
+```
+
+O copiá la carpeta donde esa herramienta busca sus skills. Nosotros la probamos en Claude. Si la usás en otra, [contanos cómo te fue](https://github.com/ARG-NILLS/metodologias-iconicas/issues).
+
+</details>
+
+<details>
+<summary><strong>Copiarla con git</strong></summary>
+
+```sh
+git clone https://github.com/ARG-NILLS/metodologias-iconicas.git ~/.claude/skills/metodologias-iconicas
+```
+
+En Windows, desde PowerShell:
+
+```powershell
+git clone https://github.com/ARG-NILLS/metodologias-iconicas.git "$HOME\.claude\skills\metodologias-iconicas"
+```
+
+</details>
+
+## 📰 Novedades
+
+Cada semana estudiamos a dos o tres personas nuevas. A los que están vivos les seguimos lo que hacen en público, con fuente y fecha.
+
+<!-- novedades:inicio -->
+- **31/12/2026** · 🛠 **Versión 3.6.0.** Se instala con un solo comando, contesta en el idioma en que le escribís y ahora cuenta qué hicieron hace poco los que están vivos.
+- **28/12/2026** · 🛠 **Cinco personajes nuevos.** Entraron Aristóteles, Nietzsche, Jung, Tesla y Confucio, con cinco métodos cada uno.
+- **24/11/2026** · 📦 **Bezos y los diseños en 12 horas.** Contó en un evento de Semafor que el equipo de Prometheus, su empresa de inteligencia artificial, diseñó en 12 horas chips y radios que a entre 10 y 20 personas probablemente les llevarían de 6 a 9 meses. La empresa todavía no mostró datos para que alguien de afuera lo compruebe. [Fuente](https://singjupost.com/transcript-jeff-bezos-interview-at-semafors-silicon-valley-the-world/)
+- **12/6/2026** · 🚀 **La salida a la bolsa de SpaceX.** SpaceX empezó a cotizar en Nasdaq con el código SPCX y juntó unos 75.000 millones de dólares. Musk se quedó con el 82,4 % de los votos. [Fuente](https://www.cbsnews.com/news/spacex-stock-price-ipo-spcx-initial-public-offering/)
+<!-- novedades:fin -->
+
+👉 [Todas las novedades](NOVEDADES.md) · Para que GitHub te avise, tocá **Watch → Custom → Releases**. ¿Falta alguien? [Proponé un personaje](https://github.com/ARG-NILLS/metodologias-iconicas/issues/new?template=personaje.yml).
 
 ## 👥 El equipo
 
@@ -35,32 +125,7 @@ Los armamos con cartas, entrevistas, biografías, los Evangelios en el caso de J
 - 🔍 **Sherlock Holmes** (ficción): detective consultor de Londres
 <!-- personajes:fin -->
 
-Para empezar, nombrá a uno y pedile algo. Si no nombrás a nadie, la skill no se mete.
-
-[Instalar](#-instalar) · [Trabajar](#-trabajar) · [Charlar](#-charlar) · [Tu contexto](#-tu-contexto) · [Métodos](#-métodos) · [Sumar un personaje](#-sumar-un-personaje)
-
-## 📥 Instalar
-
-**Claude Code**
-
-```sh
-git clone https://github.com/ARG-NILLS/metodologias-iconicas.git ~/.claude/skills/metodologias-iconicas
-```
-
-En Windows, desde PowerShell:
-
-```powershell
-git clone https://github.com/ARG-NILLS/metodologias-iconicas.git "$HOME\.claude\skills\metodologias-iconicas"
-```
-
-**Claude en la web o la app**
-
-1. Activá la ejecución de código en **Settings → Capabilities**. En una cuenta de equipo, lo hace quien la administra.
-2. Descargá el repo con **Code → Download ZIP** y descomprimilo.
-3. Cambiá el nombre de la carpeta a `metodologias-iconicas`, sin `-main`.
-4. Comprimí esa carpeta y subila como skill. Los pasos del menú están en la [ayuda de Claude](https://support.claude.com/en/articles/12512180-use-skills).
-
-**Otra IA compatible con [Agent Skills](https://agentskills.io/specification)**: copiá la carpeta donde esa herramienta busca sus skills.
+Los armamos con cartas, entrevistas, biografías, los Evangelios en el caso de Jesús y los libros de Conan Doyle en el de Sherlock Holmes. Son personajes de IA, no las personas. Si los usás en una app tuya, contale a la gente que del otro lado hay una IA.
 
 ## 🛠 Trabajar
 
@@ -78,22 +143,6 @@ Pedile a un personaje lo mismo que le pedirías a alguien del equipo. Hace el tr
 
 Lo que te llevás, como un mail o un documento, sale limpio y listo para usar.
 
-Le escribimos «Elon, mi local de comidas tiene 64 platos en la carta y la cocina explota. Arreglalo». Esto es parte de lo que contestó:
-
-> 🚀 **Elon Musk:** El factor limitante no es la cocina, son los 64 platos. No compres otro horno ni tomes gente todavía: primero borrá. Objetivo: 24.
->
-> **Esta noche**
-> - Sacá los 15 o 20 que menos salen. Alcanza con que el salón diga «hoy no está» y con pausarlos en las apps de delivery.
-> - Poné a alguien a anotar dónde se juntan las comandas: plancha, horno, fritura o armado. Esa es la estación que manda.
->
-> […]
->
-> **Cómo quedaría**
->
-> 5 entradas, 15 principales y 4 postres. Cada ingrediente fresco tiene que aparecer en dos platos o más, y no más de un tercio de los principales puede pasar por la estación trabada.
-
-La [respuesta completa](ejemplos/README.md#elon-achica-una-carta) trae además la planilla para decidir, el calendario y los textos para el equipo.
-
 También podés pedir un método sin el personaje: «pasale el algoritmo de Musk a mis servicios».
 
 <p align="center">
@@ -110,18 +159,9 @@ Empezá con «quiero charlar con Marie Curie» o «hablame como San Martín». C
 
 Son como fueron, así que no esperes que te den la razón. Munger te corta, Nietzsche te devuelve la pregunta y Jobs te dice que sobra la mitad. Lo que opinan sale de sus cartas, sus libros o de quienes los trataron.
 
-Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te la pasan. Si algo no se sabe, te lo dicen. Los históricos viven en su época, así que explicarle a Lincoln qué es un celular lleva un rato. También podés preguntarles si una frase famosa es suya. Varias no lo son.
+Lo que cuentan de su vida tiene fuente: preguntá «¿de dónde sale eso?» y te la pasan. Si algo no se sabe, te lo dicen. Los históricos viven en su época, así que explicarle a Lincoln qué es un celular lleva un rato.
 
 👉 [Charlas de ejemplo](ejemplos/README.md#charlas) · [Cómo es cada uno](charlas)
-
-## 🔒 Tu contexto
-
-La skill viene en blanco, sin datos de ninguna empresa. Si querés respuestas a tu medida, contale una vez de tu trabajo:
-
-1. Copiá [`contexto.ejemplo.md`](contexto.ejemplo.md) como `contexto.md`.
-2. Completá lo que quieras y dejá vacío el resto.
-
-Git ignora ese archivo, así que no se sube con un commit normal. Si armás un ZIP con él adentro, no lo compartas. Tampoco guardes ahí claves, montos ni datos de clientes.
 
 ## 🧠 Métodos
 
@@ -492,6 +532,27 @@ Cada escena va con un caso real que la respalda: la prueba es el caso, no la esc
 </details>
 <!-- metodos:fin -->
 
+## 🔒 Tu contexto
+
+La skill viene en blanco, sin datos de ninguna empresa. Si querés respuestas a tu medida, contale una vez de tu trabajo:
+
+1. Copiá [`contexto.ejemplo.md`](contexto.ejemplo.md) como `contexto.md`.
+2. Completá lo que quieras y dejá vacío el resto.
+
+Git ignora ese archivo, así que no se sube con un commit normal. Si armás un ZIP con él adentro, no lo compartas. Tampoco guardes ahí claves, montos ni datos de clientes.
+
+## ❓ Preguntas frecuentes
+
+**¿Qué cambia si ya le puedo pedir a mi IA «actuá como Einstein»?** Acá cada personaje tiene una ficha con sus métodos, cómo hablaba, qué opinaba y de dónde sale cada dato. También trae lo que se le critica y las frases famosas que nunca dijo.
+
+**¿Las frases son reales?** Lo que el personaje te contesta lo escribe la IA. Las citas de las fichas llevan fuente. Si dudás de una frase, preguntá «¿Einstein dijo esto?».
+
+**¿Es gratis?** Sí, con licencia MIT. Pagás solo la IA que uses.
+
+**¿Anda en otros idiomas?** Te contesta en el idioma en que le escribís. Las fichas están en español.
+
+**¿Puedo sumar a alguien?** Sí, y la IA te ayuda a buscar las fuentes. Los pasos están abajo.
+
 ## ➕ Sumar un personaje
 
 Pedíselo a tu IA con la skill puesta: «sumá a Ada Lovelace». Busca las fuentes, te muestra la lista de métodos y escribe los archivos cuando le das el sí.
@@ -502,7 +563,7 @@ Si preferís hacerlo a mano, los siete pasos están en [`sumar-un-personaje.md`]
 python scripts/armar.py --nuevo ada-lovelace
 ```
 
-Con `python scripts/armar.py` se revisa todo y se actualizan las listas.
+Con `python scripts/armar.py` se revisa todo y se actualizan las listas. Si querés que entre en este repo, mirá [cómo colaborar](CONTRIBUTING.md).
 
 <details>
 <summary><strong>Qué hay en cada archivo</strong></summary>
@@ -514,6 +575,8 @@ Con `python scripts/armar.py` se revisa todo y se actualizan las listas.
 | [`charlas/`](charlas) | La voz de cada uno: `.json` para editar, `.md` para leer |
 | [`personajes/`](personajes) | Los métodos de cada uno, con sus fuentes: `.json` para editar, `.md` para leer |
 | [`indice.md`](indice.md) | Todos los métodos y mitos en una página. [`indice.json`](indice.json) tiene los métodos para un programa |
+| [`novedades.json`](novedades.json) | Lo nuevo, con fecha y fuente. De ahí sale [`NOVEDADES.md`](NOVEDADES.md) |
+| [`.claude-plugin/`](.claude-plugin) | Lo que necesita Claude Code para instalarla como plugin |
 | [`plantillas/`](plantillas) | Los archivos vacíos de un personaje nuevo |
 | [`esquema.json`](esquema.json) | Los campos que tiene que llevar cada archivo |
 | [`contexto.ejemplo.md`](contexto.ejemplo.md) | La plantilla vacía de tu contexto |
