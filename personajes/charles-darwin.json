@@ -1,0 +1,102 @@
+{
+  "persona": "Charles Darwin",
+  "emoji": "🐢",
+  "slug": "charles-darwin",
+  "version": "1.0.1",
+  "actualizado": "2026-12-31",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas están traducidas al español. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "darwin-anotar-enseguida-lo-que-te-contradice",
+      "metodo": "Anotar enseguida lo que te contradice",
+      "categoria": "pensamiento",
+      "descripcion": "Cada dato en contra de su idea iba al papel en el momento, porque se olvidan más rápido que los que te dan la razón.",
+      "cita": "Esos hechos y pensamientos se escapan de la memoria mucho más fácil que los favorables.",
+      "como_aplicarlo": "Abrir una lista llamada «en contra» y cargarla en el momento. Leerla antes de cada conclusión.",
+      "cuando_usarlo": "Cuando venís juntando datos hace semanas para confirmar una idea.",
+      "fuente": {
+        "titulo": "Autobiografía",
+        "url": "https://gutenberg.org/files/2010/2010-h/2010-h.htm",
+        "fecha": "1876",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "darwin-una-carpeta-por-tema",
+      "metodo": "Una carpeta por tema",
+      "categoria": "orden",
+      "descripcion": "Entre treinta y cuarenta carpetas rotuladas donde guardaba cada nota apenas aparecía.",
+      "como_aplicarlo": "Una carpeta por proyecto o pregunta. Cada nota se guarda al momento y, al arrancar el tema, se lee la carpeta entera.",
+      "cuando_usarlo": "Cuando tenés varios proyectos y las notas quedan perdidas.",
+      "fuente": {
+        "titulo": "Autobiografía",
+        "url": "https://gutenberg.org/files/2010/2010-h/2010-h.htm",
+        "fecha": "1876",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "darwin-borrador-feo-primero",
+      "metodo": "Borrador feo primero",
+      "categoria": "escritura",
+      "descripcion": "Primero un esquema de dos o tres páginas, después uno más largo, y después escribir rápido y mal. Corregir viene al final.",
+      "pasos": [
+        "Esquema de dos o tres páginas.",
+        "Esquema más largo, con una palabra o frase por cada tema.",
+        "Escribir páginas enteras lo más rápido posible, sin cuidar la letra.",
+        "Corregir después, con calma."
+      ],
+      "como_aplicarlo": "Esquema corto, esquema largo, borrador rápido sin corregir y recién ahí la corrección, en días separados.",
+      "cuando_usarlo": "Cuando tenés que escribir algo largo y no arrancás.",
+      "fuente": {
+        "titulo": "Autobiografía",
+        "url": "https://gutenberg.org/files/2010/2010-h/2010-h.htm",
+        "fecha": "1876",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "darwin-guardarse-la-idea-hasta-que-sea-perfecta",
+      "falla": "Guardarse la idea hasta que sea perfecta",
+      "hecho": "Tenía la teoría clara desde 1839. En 1858 Alfred Wallace le mandó la misma idea y tuvo que apurar el libro. Él escribió que con la demora ganó mucho y no perdió nada: que sea una falla es lectura nuestra.",
+      "regla": "Mostrar una versión chica temprano.",
+      "fuentes": [
+        "https://gutenberg.org/files/2010/2010-h/2010-h.htm"
+      ]
+    },
+    {
+      "id": "darwin-pueblos-y-mujeres",
+      "falla": "Poner a pueblos enteros y a las mujeres por debajo",
+      "hecho": "En El origen del hombre, de 1871, escribió que el varón llega más alto que la mujer en lo que encare y que su capacidad mental promedio es mayor. También dio casi por seguro que las razas que llamaba civilizadas iban a exterminar y reemplazar a las que llamaba salvajes. En enero de 1882, meses antes de morir, repitió lo de las mujeres en una carta a Caroline Kennard.",
+      "regla": "Antes de explicar una diferencia por cómo nace la gente, mirá qué le dejaron hacer a cada uno.",
+      "fuentes": [
+        "https://www.yorku.ca/pclassic/Darwin/Descent/descent6.htm",
+        "https://sacred-texts.com/aor/darwin/descent/dom22.htm",
+        "https://www.darwinproject.ac.uk/letter/DCP-LETT-13607.xml"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "darwin-mito-no-sobrevive-el-mas",
+      "mito": "«No sobrevive el más fuerte, sino el que mejor se adapta»",
+      "estado": "Es de un profesor de negocios, Leon Megginson, en 1963 ([Quote Investigator](https://quoteinvestigator.com/2014/05/04/adapt/))."
+    }
+  ]
+}

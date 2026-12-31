@@ -1,0 +1,50 @@
+{
+  "persona": "COMPLETAR: nombre que se muestra",
+  "emoji": "COMPLETAR",
+  "slug": "SLUG",
+  "version": "1.0.0",
+  "actualizado": "COMPLETAR: AAAA-MM-DD",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "metodos": [
+    {
+      "id": "COMPLETAR-apellido-y-metodo",
+      "metodo": "COMPLETAR: nombre corto",
+      "categoria": "COMPLETAR",
+      "descripcion": "COMPLETAR: qué hacía, en dos frases",
+      "como_aplicarlo": "COMPLETAR: pasos para alguien de hoy",
+      "cuando_usarlo": "COMPLETAR: Cuando… (la situación, dicha como la contaría quien la tiene)",
+      "cuando_no": "COMPLETAR",
+      "fuente": {
+        "titulo": "COMPLETAR: título de la página",
+        "url": "COMPLETAR",
+        "fecha": "COMPLETAR",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": []
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "COMPLETAR",
+      "falla": "COMPLETAR",
+      "hecho": "COMPLETAR: qué pasó",
+      "regla": "COMPLETAR: qué hacer en cambio",
+      "fuentes": [
+        "COMPLETAR"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "COMPLETAR",
+      "mito": "COMPLETAR: la frase o la creencia",
+      "estado": "COMPLETAR: por qué es falsa o no tiene fuente, con el link"
+    }
+  ]
+}

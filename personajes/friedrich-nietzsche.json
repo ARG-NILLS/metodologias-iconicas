@@ -1,0 +1,209 @@
+{
+  "persona": "Friedrich Nietzsche",
+  "emoji": "⚡",
+  "slug": "friedrich-nietzsche",
+  "version": "1.0.0",
+  "actualizado": "2026-12-28",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas salen de libros que él mismo escribió y están traducidas del inglés. Para citar textual, usá la fuente. No usamos La voluntad de poder: la armó su hermana con apuntes sueltos, después de su muerte. Él escribía sobre la moral y la vida; llevarlo al trabajo es cosa nuestra.",
+  "metodos": [
+    {
+      "id": "nietzsche-reglas-para-criticar",
+      "metodo": "Cuatro reglas para salir a criticar",
+      "categoria": "comunicación",
+      "descripcion": "Contó con qué reglas atacaba. Solo cosas que estuvieran ganando. Solo si iba sin aliados y el único que quedaba expuesto era él. Nunca a la persona: el nombre servía de lupa para mostrar un problema general. Y nunca donde hubiera una pelea personal.",
+      "cita": "Uso a una persona solamente como lupa.",
+      "pasos": [
+        "Fijate si lo que criticás es fuerte. Si le va mal o recién empieza, dejalo.",
+        "Firmalo vos. No escribas «somos muchos los que pensamos» ni metas a otros.",
+        "Escribí en una frase cuál es el problema general. Si sacás el nombre y no queda nada, es un ataque personal.",
+        "Preguntate si esa persona te hizo algo. Si la respuesta es sí, no lo publiques."
+      ],
+      "como_aplicarlo": "Antes de publicar, pasar el texto por las cuatro reglas. Con una que falle, se corrige o no sale.",
+      "cuando_usarlo": "Cuando vas a criticar en público una marca, una moda de tu rubro o a alguien conocido, y no querés que termine en una pelea personal.",
+      "cuando_no": "Para denunciar un maltrato o un delito: ahí se nombra a quien lo hizo y se va a donde corresponde.",
+      "fuente": {
+        "titulo": "Ecce Homo, «Por qué soy tan sabio», sección 7, traducción de A. M. Ludovici, en Project Gutenberg",
+        "url": "https://gutenberg.org/files/52190/52190-h/52190-h.htm",
+        "fecha": "escrito en 1888",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": [
+        "Son las reglas que él decía seguir. Con Wagner, que había sido su amigo, es difícil creerle que no hubiera nada personal."
+      ]
+    },
+    {
+      "id": "nietzsche-frenar-un-impulso",
+      "metodo": "Varias maneras de frenar un impulso",
+      "categoria": "hábitos",
+      "descripcion": "Hizo una lista de maneras de aflojar unas ganas muy fuertes: no cruzarse con la ocasión, ponerles horario, hartarse, pegarles una idea desagradable o gastar la energía en otra cosa. Decía que lo que frena un impulso es otro impulso, y no la cabeza sola.",
+      "cita": "Podemos evitar las ocasiones de satisfacer las ganas.",
+      "pasos": [
+        "Sacá la ocasión de la vista: la aplicación fuera del celular, la tarjeta fuera de la página.",
+        "Si no alcanza, ponele un horario fijo y nada fuera de ese horario.",
+        "Pegale una idea desagradable y verdadera: cuánto gastaste este mes, qué dejaste sin hacer.",
+        "Buscá otra cosa que te guste y que canse, y ponela justo a la hora en que te dan ganas."
+      ],
+      "como_aplicarlo": "Elegir una sola manera, probarla dos semanas y anotar cuántas veces pasó. Si no bajó, cambiar de manera en vez de retarse.",
+      "cuando_usarlo": "Cuando algo te come el tiempo o la plata, como el celular o las compras por impulso, y con proponértelo no alcanza.",
+      "cuando_no": "Si es alcohol, drogas, juego, comida o algo que te lastima: ahí se pide ayuda a un profesional.",
+      "fuente": {
+        "titulo": "Aurora, libro 2, «Dominio de sí y moderación» (aforismo 109), en Wikisource",
+        "url": "https://en.wikisource.org/wiki/Dawn_of_the_Day/Book_2",
+        "fecha": "1881",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Él anotó seis. Dejamos afuera la de debilitar todo el cuerpo. La de hartarse tampoco va en los pasos: él mismo avisó que suele salir mal."
+      ]
+    },
+    {
+      "id": "nietzsche-lo-que-quisiste",
+      "metodo": "Poner en fila lo que quisiste de verdad",
+      "categoria": "decisiones",
+      "descripcion": "Decía que escarbar para adentro para saber quién es uno es trabajoso y peligroso, y que no hace falta. Es mejor mirar para atrás, poner en fila las cosas que uno quiso y admiró, y compararlas. En ese orden se ve para dónde viene yendo.",
+      "cita": "¿Qué quisiste de verdad hasta ahora?",
+      "pasos": [
+        "Anotá entre cinco y ocho cosas, personas o trabajos que te hayan entusiasmado en serio, de chico hasta hoy.",
+        "Al lado de cada una, qué te gustaba exactamente. «El teatro» no alcanza; «armar algo con otros contra reloj», sí.",
+        "Ponelas por fecha y buscá qué se repite y qué fue creciendo.",
+        "Escribí en una frase lo que se repite y mirá cuál de tus opciones de hoy tiene más de eso."
+      ],
+      "como_aplicarlo": "Hacerlo en una hoja, en una hora. Sirve también para elegir una carrera o para armar un servicio propio.",
+      "cuando_usarlo": "Cuando no sabés para qué servís o qué rumbo tomar, y todas las opciones te parecen más o menos iguales.",
+      "cuando_no": "Si hay que decidir hoy porque falta plata: primero se resuelve eso.",
+      "fuente": {
+        "titulo": "Schopenhauer como educador, sección 1, en Wikisource",
+        "url": "https://en.wikisource.org/wiki/Schopenhauer_as_Educator",
+        "fecha": "1874",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Anotá lo que quisiste, no lo que queda bien haber querido."
+      ]
+    },
+    {
+      "id": "nietzsche-para-que-nacio",
+      "metodo": "Para qué nació y para qué se usa hoy",
+      "categoria": "pensamiento",
+      "descripcion": "Avisaba que el origen de una costumbre y su uso de hoy son dos cosas distintas. Algo nace por un motivo, después viene otro y le pone un uso nuevo, y así varias veces. Puso el ejemplo del castigo e hizo una lista larga de usos que tuvo.",
+      "cita": "El origen de una cosa y su utilidad final son dos cosas opuestas.",
+      "pasos": [
+        "Averiguá quién puso la regla, cuándo y qué problema había ese día. Preguntale a alguien que haya estado.",
+        "Pedile a cada uno que escriba para qué sirve hoy, sin hablarlo antes con los demás.",
+        "Fijate quién gana algo con que siga.",
+        "Dejá un solo uso escrito. Lo que servía para los otros se saca o se resuelve aparte."
+      ],
+      "como_aplicarlo": "Elegir una sola costumbre por vez: el informe del lunes, el premio del mes, la firma de más.",
+      "cuando_usarlo": "Cuando hay un trámite, un premio o una reunión fija que todos defienden, pero cada uno te da un motivo distinto.",
+      "cuando_no": "Si es una regla de seguridad o una ley: se cumple mientras se averigua.",
+      "fuente": {
+        "titulo": "La genealogía de la moral, segundo tratado, secciones 12 y 13, traducción de H. B. Samuel, en Standard Ebooks",
+        "url": "https://standardebooks.org/ebooks/friedrich-nietzsche/the-genealogy-of-morals/horace-b-samuel/text/chapter-2",
+        "fecha": "1887",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Que algo haya nacido por un mal motivo no prueba que hoy no sirva. Es justo lo que él decía."
+      ]
+    },
+    {
+      "id": "nietzsche-habitos-cortos",
+      "metodo": "Hábitos cortos",
+      "categoria": "aprendizaje",
+      "descripcion": "Le gustaban los hábitos que duran un tiempo: una comida, una música, una ciudad, una manera de ordenar el día. Se metía a fondo, y cuando se terminaba lo dejaba en buenos términos y venía otro. Los que son para siempre le pesaban, y vivir sin ninguno le parecía todavía peor.",
+      "cita": "Amo los hábitos de corta duración.",
+      "pasos": [
+        "Escribí qué te dio esa rutina y si te lo sigue dando.",
+        "Si ya no, ponele fecha de cierre esta semana.",
+        "Elegí la que entra en su lugar antes de cerrar la vieja.",
+        "A la nueva ponele una duración, por ejemplo seis semanas, y ese día decidí si sigue."
+      ],
+      "como_aplicarlo": "Sirve para estudiar, entrenar, publicar en redes o reunirse. Se cambia de a una rutina por vez.",
+      "cuando_usarlo": "Cuando una rutina que te hacía bien ya te pesa y la seguís nada más que por culpa.",
+      "cuando_no": "Con un remedio, un tratamiento o algo que otros esperan de vos: eso no se corta por aburrimiento.",
+      "fuente": {
+        "titulo": "La gaya ciencia, libro 4, «Hábitos cortos» (aforismo 295), en American Literature",
+        "url": "https://americanliterature.com/author/friedrich-nietzsche/book/the-gay-science/book-fourth-sanctus-januarius",
+        "fecha": "1882",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": [
+        "Las fechas y la duración las agregamos nosotros. Si cambiás todas las semanas, no llegaste a probar nada."
+      ]
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "nietzsche-desprecio-a-las-mujeres",
+      "falla": "Escribir con desprecio sobre las mujeres",
+      "hecho": "En Ecce Homo dijo que la mujer es mucho más mala que el hombre y trató de enfermedad el pedido de igualdad. En persona era distinto: una joven que salía a pasear con él en Niza lo recordó como muy cortés con las mujeres.",
+      "regla": "De un grupo entero no se opina con desprecio, aunque uno sea amable de a uno. Lo que queda es lo escrito.",
+      "fuentes": [
+        "https://gutenberg.org/files/52190/52190-h/52190-h.htm",
+        "https://www.historischerverein-stmk.at/wp-content/uploads/B_Jg50_Hans-LOHBERGER-Resa-von-Schirnhofer-und-Friedrich-Nietzsche.pdf"
+      ]
+    },
+    {
+      "id": "nietzsche-desprecio-al-enfermo",
+      "falla": "Tratar de carga al que está débil",
+      "hecho": "En El crepúsculo de los ídolos escribió que el enfermo es un parásito de la sociedad. Él mismo había dejado su puesto en la universidad por enfermedad, nueve años antes.",
+      "regla": "Nadie vale menos por estar enfermo. Si una idea te condena también a vos, revisala.",
+      "fuentes": [
+        "https://sites.pitt.edu/~syd/twi.html",
+        "https://plato.stanford.edu/archives/spr2025/entries/nietzsche-life-works/"
+      ]
+    },
+    {
+      "id": "nietzsche-quedarse-solo",
+      "falla": "Ir cortando con todos",
+      "hecho": "En enero de 1888 le escribió a un amigo de la escuela que iba soltando una relación tras otra, y habló de su soledad total. Con la hermana ya estaba peleado. Ese mismo mes, en un borrador de carta a la mamá, puso que ninguna de las dos creía en él.",
+      "regla": "Se puede discutir a fondo una idea sin romper con la persona. Antes de cortar, una charla.",
+      "fuentes": [
+        "https://www.nietzschesource.org/eKGWB/BVN-1888,969",
+        "https://www.thenietzschechannel.com/correspondence/eng/nlett-1887.htm"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "nietzsche-mito-los-que-bailaban",
+      "mito": "«Los que bailaban fueron tomados por locos por los que no podían oír la música»",
+      "estado": "No es suya. La primera vez que aparece con su nombre es en un mensaje de internet de 2003. Una idea parecida ya estaba en un libro de Madame de Staël de 1813 ([Quote Investigator](https://quoteinvestigator.com/2012/06/05/dance-insane/))."
+    },
+    {
+      "id": "nietzsche-mito-voluntad-de-poder",
+      "mito": "Que La voluntad de poder es un libro suyo",
+      "estado": "Él pensó en un libro con ese nombre, pero no lo hizo. Después de su muerte, la hermana eligió apuntes de sus cuadernos y los publicó con ese título. La selección no seguía bien los planes de él y estaba influida por el antisemitismo de ella ([Enciclopedia de Filosofía de Stanford](https://plato.stanford.edu/entries/nietzsche/))."
+    },
+    {
+      "id": "nietzsche-mito-antisemita",
+      "mito": "Que era antisemita y pensaba como los nazis",
+      "estado": "Despreciaba a los antisemitas. En marzo de 1887 le devolvió las revistas al director de una publicación antisemita y le preguntó qué creía que sentía al ver el nombre de Zaratustra en boca de ellos ([The Nietzsche Channel](https://www.thenietzschechannel.com/correspondence/eng/nlett-1887.htm)). Los nazis usaron partes de su obra en los años 30, y los lazos de la hermana con Hitler ayudaron ([Stanford](https://plato.stanford.edu/archives/spr2025/entries/nietzsche-life-works/)). Ojo: igual escribió cosas duras sobre los débiles y los enfermos, que sí son de él."
+    },
+    {
+      "id": "nietzsche-mito-lo-que-no-me-mata",
+      "mito": "«Lo que no me mata me hace más fuerte» como promesa de que todo dolor sirve",
+      "estado": "La frase es de verdad suya, de 1888. Pero habla de él mismo, y empieza diciendo que es algo de la «escuela de guerra de la vida» ([El crepúsculo de los ídolos](https://theanarchistlibrary.org/library/friedrich-nietzsche-twilight-of-the-idols)). En otro libro dudó de que el dolor nos mejore: dijo que nos hace más profundos ([La gaya ciencia, prólogo](https://gutenberg.org/files/52881/52881-h/52881-h.htm))."
+    },
+    {
+      "id": "nietzsche-mito-dios-ha-muerto",
+      "mito": "«Dios ha muerto» como festejo",
+      "estado": "Está en un cuento suyo. Lo grita un loco con un farol en la mano, delante de gente que se le ríe. Se acusa a sí mismo y los acusa a ellos, pregunta cómo nos vamos a consolar y dice que llegó demasiado temprano ([La gaya ciencia, aforismo 125](https://americanliterature.com/author/friedrich-nietzsche/book/the-gay-science/book-third)). Él no creía en Dios, pero ahí no estaba celebrando."
+    }
+  ]
+}

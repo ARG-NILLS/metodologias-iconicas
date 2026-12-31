@@ -1,0 +1,100 @@
+{
+  "persona": "J. Robert Oppenheimer",
+  "emoji": "⚛️",
+  "slug": "robert-oppenheimer",
+  "version": "1.0.0",
+  "actualizado": "2026-12-27",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas están traducidas al español. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "oppenheimer-todos-ven-el-problema-entero",
+      "metodo": "Todos ven el problema entero",
+      "categoria": "reuniones y comunicación",
+      "descripcion": "Una reunión fija por semana donde cada área cuenta avances y trabas a las demás. La defendió contra los que querían separar a los equipos.",
+      "como_aplicarlo": "Un encuentro semanal corto: un área muestra en qué está trabada y las demás proponen. No es para repasar tareas.",
+      "cuando_usarlo": "Cuando cada área conoce solo su pedazo y las soluciones no se cruzan.",
+      "cuando_no": "Datos personales, de clientes o confidenciales: esos no se abren a todos.",
+      "fuente": {
+        "titulo": "Victor Weisskopf, Physics Today",
+        "url": "https://aip.brightspotcdn.com/PTO.v20.i10.39_1.online.pdf",
+        "fecha": "1967-10",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Lo cuenta un físico que trabajó ahí, no él."
+      ]
+    },
+    {
+      "id": "oppenheimer-reordenar-el-equipo-segun-el-problema",
+      "metodo": "Reordenar el equipo según el problema",
+      "categoria": "equipo",
+      "descripcion": "Cuando el plan principal no sirvió más, en 1944, rearmó el laboratorio alrededor del problema nuevo en lugar de sumarle tareas a la estructura vieja.",
+      "como_aplicarlo": "Escribir el problema de hoy en una frase y armar los grupos desde ahí, con un responsable cada uno. Recién después acomodar a las personas.",
+      "cuando_usarlo": "Cuando cambió el objetivo y el equipo sigue organizado para el anterior.",
+      "cuando_no": "Un cambio chico o de pocas semanas: reordenar cuesta más.",
+      "fuente": {
+        "titulo": "Departamento de Energía de EE. UU.",
+        "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1945/implosion_necessity.htm",
+        "fecha": "1944-07",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "inferencia",
+      "advertencias": []
+    },
+    {
+      "id": "oppenheimer-un-segundo-camino-abierto",
+      "metodo": "Un segundo camino abierto",
+      "categoria": "estrategia",
+      "descripcion": "Mantener viva, en chico, una alternativa al plan principal. Cuando el principal falló, la otra línea ya estaba empezada.",
+      "como_aplicarlo": "Elegir la dependencia más peligrosa y dedicarle a la alternativa poco tiempo fijo por semana. Definir qué señal hace cambiar de camino.",
+      "cuando_usarlo": "Cuando todo depende de que una sola cosa salga bien: un proveedor, un cliente, una herramienta.",
+      "cuando_no": "Si la alternativa se come los recursos de la principal.",
+      "fuente": {
+        "titulo": "Departamento de Energía de EE. UU.",
+        "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1945/implosion_necessity.htm",
+        "fecha": "1944-07",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "inferencia",
+      "advertencias": [
+        "La fuente cuenta lo que pasó en el laboratorio que él dirigía; llamarlo método es nuestro."
+      ]
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "oppenheimer-hacer-primero-y-discutir-despues",
+      "falla": "Hacer primero y discutir después",
+      "hecho": "En 1954 dijo que, cuando algo es técnicamente tentador, se hace, y que qué hacer con eso se discute después. Hablaba de la bomba atómica.",
+      "regla": "El daño posible se discute antes de empezar.",
+      "fuentes": [
+        "https://libquotes.com/j-robert-oppenheimer/quote/lbh8c6u"
+      ]
+    },
+    {
+      "id": "oppenheimer-callar-un-problema-serio",
+      "falla": "Callar un problema serio",
+      "hecho": "Tardó ocho meses en avisar que le habían propuesto pasar información.",
+      "regla": "Avisar enseguida, aunque incomode.",
+      "fuentes": [
+        "https://ahf.nuclearmuseum.org/ahf/history/oppenheimer-security-hearing"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "oppenheimer-mito-que-dijo-me-converti",
+      "mito": "Que dijo «me convertí en la muerte» al ver la explosión",
+      "estado": "La frase es de un texto hindú y él contó años después que la recordó. Su hermano, que estaba ahí, recordaba solo un «funcionó» ([MIT Technology Review](https://www.technologyreview.com/2007/10/15/223531/oppenheimers-ghost-3/))."
+    }
+  ]
+}

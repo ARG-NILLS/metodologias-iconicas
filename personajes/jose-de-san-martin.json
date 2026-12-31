@@ -1,0 +1,94 @@
+{
+  "persona": "José de San Martín",
+  "emoji": "🏔️",
+  "slug": "jose-de-san-martin",
+  "version": "1.0.0",
+  "actualizado": "2026-12-27",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas están en su idioma original.",
+  "metodos": [
+    {
+      "id": "sanmartin-el-obstaculo-que-no-te-deja-dormir",
+      "metodo": "El obstáculo que no te deja dormir",
+      "categoria": "estrategia",
+      "descripcion": "Separar lo que asusta de lo que de verdad puede frenarte. Le escribió a Guido que no lo desvelaba el enemigo, sino cruzar los Andes.",
+      "cita": "Lo que no me deja dormir es no la oposición que puedan oponer los enemigos sino el atravesar estos inmensos montes.",
+      "como_aplicarlo": "Listar las preocupaciones y preguntar cuál, si falla, frena todo. Poner ahí la mayor parte de la preparación.",
+      "cuando_usarlo": "Cuando tenés un plan grande con mil preocupaciones y no sabés a cuál dedicarle el tiempo.",
+      "fuente": {
+        "titulo": "Carta a Tomás Guido, vía Los Andes",
+        "url": "https://www.losandes.com.ar/columnistas/atravesar-esos-inmensos-montes-n5938156",
+        "fecha": "1816-06-14",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Es una carta sobre una guerra: se copia cómo ordena el problema, no el contexto."
+      ]
+    },
+    {
+      "id": "sanmartin-reconocer-el-camino-antes",
+      "metodo": "Reconocer el camino antes",
+      "categoria": "lanzamientos",
+      "descripcion": "Antes de mover al ejército mandó ingenieros a recorrer los pasos, el agua y los caminos.",
+      "como_aplicarlo": "Que una o dos personas hagan el recorrido completo antes y anoten dónde se traba. Recién ahí fijar fecha para el resto.",
+      "cuando_usarlo": "Cuando vas a mover a todos a algo nuevo: una mudanza, un sistema, un proceso.",
+      "fuente": {
+        "titulo": "Memoria Chilena",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-96742.html",
+        "fecha": "1816",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "inferencia",
+      "advertencias": [
+        "La historia del guía con memoria fotográfica está discutida: no se usa como prueba."
+      ]
+    },
+    {
+      "id": "sanmartin-caminos-separados-un-punto-de-encuentro",
+      "metodo": "Caminos separados, un punto de encuentro",
+      "categoria": "ejecución",
+      "descripcion": "Seis columnas por seis pasos distintos; las dos principales se juntaron al pie de Chacabuco tres días antes de la batalla.",
+      "como_aplicarlo": "Fijar primero el lugar y el día donde se junta todo, con margen antes de la entrega. Cada equipo elige su camino y avisa si no llega.",
+      "cuando_usarlo": "Cuando varios equipos avanzan en paralelo y todo tiene que juntarse un día.",
+      "fuente": {
+        "titulo": "Memoria Chilena",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-93422.html",
+        "fecha": "1817-02-09",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "inferencia",
+      "advertencias": []
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "sanmartin-pagar-cualquier-costo",
+      "falla": "Pagar cualquier costo",
+      "hecho": "De 9.821 mulas que salieron de Mendoza, a Santiago llegaron 4.330. También hubo muertes por frío y muchas deserciones.",
+      "regla": "Fijar antes cuánto se puede perder.",
+      "fuentes": [
+        "https://www.memoriachilena.gob.cl/602/w3-article-96742.html"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "sanmartin-mito-la-soberbia-es-una",
+      "mito": "«La soberbia es una discapacidad…»",
+      "estado": "El Instituto Sanmartiniano no la tiene registrada ([Chequeado](https://chequeado.com/ultimas-noticias/frases-de-jose-de-san-martin-cuales-son-verdaderas-y-cuales-nunca-dijo/))."
+    },
+    {
+      "id": "sanmartin-mito-que-alvarez-condarco-guio",
+      "mito": "Que Álvarez Condarco guio el cruce con su memoria fotográfica",
+      "estado": "Está discutido, porque no hay un documento que lo pruebe, y los guías fueron baqueanos ([Diario de Cuyo](https://www.diariodecuyo.com.ar/noticias/alvarez-condarco-no-fue-el-super-guia-de-san-martin-en-la-cordillera-900003.html))."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "persona": "Marie Curie",
+  "emoji": "🧪",
+  "slug": "marie-curie",
+  "version": "1.0.0",
+  "actualizado": "2026-12-27",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas están traducidas al español. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "curie-probar-todo-no-solo-lo-obvio",
+      "metodo": "Probar todo, no solo lo obvio",
+      "categoria": "datos",
+      "descripcion": "No se quedó con el uranio: midió una gran cantidad de metales, sales y minerales, uno por uno, y ahí apareció lo raro.",
+      "como_aplicarlo": "Listar todas las opciones, también las que parecen tontas, y medirlas a todas igual y rápido. Profundizar solo en la que da raro.",
+      "cuando_usarlo": "Cuando estás probando siempre las mismas dos o tres opciones.",
+      "cuando_no": "Cuando medir cada opción es caro: primero achicar la lista.",
+      "fuente": {
+        "titulo": "Nota de 1898, traducida por Carmen Giunta",
+        "url": "https://web.lemoyne.edu/GIUNTA/curie98.html",
+        "fecha": "1898-04-12",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": []
+    },
+    {
+      "id": "curie-armar-la-version-limpia-y-comparar",
+      "metodo": "Armar la versión limpia y comparar",
+      "categoria": "datos",
+      "descripcion": "Un mineral daba más de lo esperado. Lo fabricó con ingredientes puros, dio normal, y así supo que en el natural había algo más.",
+      "pasos": [
+        "Elegir el caso que da raro.",
+        "Rehacerlo solo con partes conocidas y limpias.",
+        "Medir los dos igual.",
+        "Si el limpio da normal, la causa está en lo que el otro tiene de más."
+      ],
+      "como_aplicarlo": "Rehacer el caso con lo mínimo y conocido. Si ahí anda bien, sumar una cosa por vez hasta que vuelva lo raro.",
+      "cuando_usarlo": "Cuando algo da un resultado raro y no sabés qué lo causa.",
+      "fuente": {
+        "titulo": "Nota de 1898, traducida por Carmen Giunta",
+        "url": "https://web.lemoyne.edu/GIUNTA/curie98.html",
+        "fecha": "1898-04-12",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": []
+    },
+    {
+      "id": "curie-llevar-la-herramienta-al-problema",
+      "metodo": "Llevar la herramienta al problema",
+      "categoria": "producto",
+      "descripcion": "En la guerra puso equipos de rayos X en autos, aprendió a manejar y formó a 150 mujeres para usarlos.",
+      "como_aplicarlo": "Preguntar dónde está la gente cuando tiene el problema, armar la versión que viaja y enseñarle a alguien de ahí a usarla.",
+      "cuando_usarlo": "Cuando tenés una solución que funciona, pero la gente que la necesita no llega a ella.",
+      "fuente": {
+        "titulo": "Smithsonian",
+        "url": "https://www.smithsonianmag.com/history/how-marie-curie-brought-x-ray-machines-to-battlefield-180965240/",
+        "fecha": "1914",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "inferencia",
+      "advertencias": []
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "curie-trabajar-sin-cuidarse",
+      "falla": "Trabajar sin cuidarse",
+      "hecho": "Llevaba frascos radiactivos en el bolsillo; sus papeles siguen siendo radiactivos.",
+      "regla": "Ningún resultado vale la salud: si no se conoce el riesgo, se trabaja con protección.",
+      "fuentes": [
+        "https://www.csmonitor.com/Innovation/Horizons/2011/1107/Marie-Curie-Why-her-papers-are-still-radioactive"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "curie-mito-nada-en-la-vida",
+      "mito": "«Nada en la vida debe ser temido, solo comprendido»",
+      "estado": "Está en todos lados, pero no ubicamos dónde la dijo. Eso no prueba que sea falsa."
+    }
+  ]
+}

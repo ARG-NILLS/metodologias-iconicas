@@ -1,0 +1,645 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ficha de un personaje",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "persona",
+    "emoji",
+    "slug",
+    "version",
+    "actualizado",
+    "leyenda_certeza",
+    "metodos",
+    "no_copiar",
+    "mitos"
+  ],
+  "properties": {
+    "persona": {
+      "type": "string"
+    },
+    "emoji": {
+      "type": "string"
+    },
+    "apodo": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "actualizado": {
+      "type": "string"
+    },
+    "leyenda_certeza": {
+      "type": "object"
+    },
+    "nota_citas": {
+      "type": "string"
+    },
+    "metodos": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/metodo"
+      }
+    },
+    "habitos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/habito"
+      }
+    },
+    "no_copiar": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/no_copiar"
+      },
+      "minItems": 1
+    },
+    "mitos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/mito"
+      }
+    }
+  },
+  "$defs": {
+    "metodo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "metodo",
+        "categoria",
+        "descripcion",
+        "como_aplicarlo",
+        "cuando_usarlo",
+        "fuente",
+        "certeza",
+        "tipo",
+        "advertencias"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "metodo": {
+          "type": "string"
+        },
+        "categoria": {
+          "type": "string"
+        },
+        "descripcion": {
+          "type": "string"
+        },
+        "cita": {
+          "type": "string"
+        },
+        "pasos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "como_aplicarlo": {
+          "type": "string"
+        },
+        "cuando_usarlo": {
+          "type": "string"
+        },
+        "cuando_no": {
+          "type": "string"
+        },
+        "fuente": {
+          "type": "object",
+          "required": [
+            "titulo",
+            "url",
+            "fecha",
+            "tipo"
+          ],
+          "properties": {
+            "titulo": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "fecha": {
+              "type": "string"
+            },
+            "tipo": {
+              "enum": [
+                "primaria",
+                "terceros",
+                "ficcion"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "caso_real": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "que_paso",
+            "titulo",
+            "url",
+            "fecha"
+          ],
+          "properties": {
+            "que_paso": {
+              "type": "string"
+            },
+            "titulo": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "fecha": {
+              "type": "string"
+            }
+          }
+        },
+        "certeza": {
+          "enum": [
+            "confirmado",
+            "terceros",
+            "ficcion"
+          ]
+        },
+        "tipo": {
+          "enum": [
+            "hecho",
+            "inferencia",
+            "propuesta"
+          ]
+        },
+        "advertencias": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "habito": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "habito",
+        "detalle",
+        "certeza",
+        "copiar",
+        "fuente"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "habito": {
+          "type": "string"
+        },
+        "detalle": {
+          "type": "string"
+        },
+        "certeza": {
+          "enum": [
+            "confirmado",
+            "terceros"
+          ]
+        },
+        "copiar": {
+          "type": "boolean"
+        },
+        "fuente": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "titulo",
+            "url",
+            "fecha"
+          ],
+          "properties": {
+            "titulo": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "fecha": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "no_copiar": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "falla",
+        "hecho",
+        "regla",
+        "fuentes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "falla": {
+          "type": "string"
+        },
+        "hecho": {
+          "type": "string"
+        },
+        "regla": {
+          "type": "string"
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "mito": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "mito",
+        "estado"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "mito": {
+          "type": "string"
+        },
+        "estado": {
+          "type": "string"
+        }
+      }
+    },
+    "charla": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slug",
+        "version",
+        "actualizado",
+        "vive",
+        "situacion",
+        "sabe_hasta",
+        "quien_es",
+        "opiniones",
+        "datos",
+        "voz",
+        "rasgos",
+        "no_hacer",
+        "maneras"
+      ],
+      "properties": {
+        "slug": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "actualizado": {
+          "type": "string"
+        },
+        "vive": {
+          "type": "boolean"
+        },
+        "situacion": {
+          "enum": [
+            "historico",
+            "reciente",
+            "vivo",
+            "ficcion"
+          ]
+        },
+        "sabe_hasta": {
+          "type": "string"
+        },
+        "quien_es": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "texto",
+            "fuente"
+          ],
+          "properties": {
+            "texto": {
+              "type": "string"
+            },
+            "fuente": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "titulo",
+                "url",
+                "fecha"
+              ],
+              "properties": {
+                "titulo": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                },
+                "fecha": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "rasgos": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/rasgo"
+          }
+        },
+        "no_hacer": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "opiniones": {
+          "type": "array",
+          "minItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tema",
+              "que",
+              "certeza",
+              "fuente"
+            ],
+            "properties": {
+              "tema": {
+                "enum": [
+                  "plata",
+                  "trabajo",
+                  "gente",
+                  "familia",
+                  "educacion",
+                  "religion",
+                  "ciencia",
+                  "arte",
+                  "colegas",
+                  "poder",
+                  "politica_de_su_epoca",
+                  "fracaso"
+                ]
+              },
+              "que": {
+                "type": "string"
+              },
+              "certeza": {
+                "enum": [
+                  "confirmado",
+                  "terceros",
+                  "ficcion"
+                ]
+              },
+              "fuente": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "titulo",
+                  "url",
+                  "fecha"
+                ],
+                "properties": {
+                  "titulo": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "fecha": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "datos": {
+          "type": "array",
+          "minItems": 5,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tema",
+              "que",
+              "certeza",
+              "fuente"
+            ],
+            "properties": {
+              "tema": {
+                "enum": [
+                  "infancia",
+                  "casa",
+                  "amigos",
+                  "gustos",
+                  "dia_comun",
+                  "trabajo",
+                  "error"
+                ]
+              },
+              "que": {
+                "type": "string"
+              },
+              "certeza": {
+                "enum": [
+                  "confirmado",
+                  "terceros",
+                  "ficcion"
+                ]
+              },
+              "fuente": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "titulo",
+                  "url",
+                  "fecha"
+                ],
+                "properties": {
+                  "titulo": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "fecha": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "maneras": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "al_saludar",
+            "si_preguntan_si_es_ia",
+            "al_despedirse"
+          ],
+          "properties": {
+            "al_saludar": {
+              "type": "string"
+            },
+            "si_preguntan_si_es_ia": {
+              "type": "string"
+            },
+            "al_despedirse": {
+              "type": "string"
+            }
+          }
+        },
+        "voz": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "forma",
+            "mira_primero",
+            "muestras"
+          ],
+          "properties": {
+            "forma": {
+              "type": "string"
+            },
+            "mira_primero": {
+              "type": "string"
+            },
+            "muestras": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "texto",
+                  "que_muestra",
+                  "certeza"
+                ],
+                "properties": {
+                  "texto": {
+                    "type": "string"
+                  },
+                  "que_muestra": {
+                    "type": "string"
+                  },
+                  "certeza": {
+                    "enum": [
+                      "confirmado",
+                      "terceros",
+                      "ficcion",
+                      "propia"
+                    ]
+                  },
+                  "fuente": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "titulo",
+                      "url",
+                      "fecha"
+                    ],
+                    "properties": {
+                      "titulo": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": "string"
+                      },
+                      "fecha": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "rasgo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tipo",
+        "que",
+        "en_la_charla",
+        "certeza"
+      ],
+      "properties": {
+        "tipo": {
+          "enum": [
+            "caracter",
+            "humor",
+            "habla",
+            "acento",
+            "trato",
+            "enojo"
+          ]
+        },
+        "que": {
+          "type": "string"
+        },
+        "en_la_charla": {
+          "type": "string"
+        },
+        "certeza": {
+          "enum": [
+            "confirmado",
+            "terceros",
+            "inferencia",
+            "ficcion"
+          ]
+        },
+        "fuente": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "titulo",
+            "url",
+            "fecha"
+          ],
+          "properties": {
+            "titulo": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "fecha": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

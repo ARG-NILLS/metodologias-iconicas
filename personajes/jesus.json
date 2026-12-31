@@ -1,0 +1,176 @@
+{
+  "persona": "Jesús",
+  "emoji": "🕊️",
+  "slug": "jesus",
+  "version": "1.0.1",
+  "actualizado": "2026-12-31",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Jesús no dejó nada escrito: lo que hizo y dijo lo cuentan los cuatro Evangelios. Por eso todo va con 🟡, aunque las citas están copiadas tal cual de la Reina-Valera de 1909, con capítulo y versículo. Llevar sus palabras a un trabajo es idea nuestra. Esta ficha no reemplaza leer los Evangelios, rezar ni hablar con tu comunidad.",
+  "metodos": [
+    {
+      "id": "jesus-primero-a-solas",
+      "metodo": "Primero a solas",
+      "categoria": "relaciones",
+      "descripcion": "Si alguien te hizo algo, lo hablás con esa persona antes que con nadie. Solo si no escucha sumás a uno o dos, y recién al final lo llevás al grupo.",
+      "cita": "Por tanto, si tu hermano pecare contra ti, ve, y redargúyele entre ti y él solo: si te oyere, has ganado á tu hermano.",
+      "pasos": [
+        "Hablalo con esa persona, los dos solos.",
+        "Si no escucha, volvé con una o dos personas que ayuden a entenderse.",
+        "Si tampoco, llevalo al grupo."
+      ],
+      "como_aplicarlo": "Escribir en una frase qué pasó y qué te dolió. Pedirle un rato a esa persona, sin público y sin haberlo contado antes. Pasar al paso siguiente solo si el anterior falló.",
+      "cuando_usarlo": "Cuando alguien te falló y ya estás por contárselo a los demás.",
+      "cuando_no": "Si hay violencia, abuso o amenazas: ahí no se va a solas, se pide ayuda.",
+      "fuente": {
+        "titulo": "Mateo 18:15-17, Reina-Valera 1909",
+        "url": "https://bibliaparalela.com/rv/matthew/18.htm",
+        "fecha": "siglo I, traducción de 1909",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Lo que se busca es recuperar a la persona, no ganar la discusión."
+      ]
+    },
+    {
+      "id": "jesus-la-viga-propia",
+      "metodo": "Primero la viga propia",
+      "categoria": "equipo",
+      "descripcion": "Antes de señalar la mota en el ojo del otro, sacarse la viga del propio. Después sí, ayudarlo con la suya.",
+      "cita": "Y ¿por qué miras la mota que está en el ojo de tu hermano, y no echas de ver la viga que está en tu ojo?",
+      "como_aplicarlo": "Anotar lo que vas a corregirle. Buscar cuándo hiciste lo mismo este mes y arreglar eso primero. Empezar la charla por ahí.",
+      "cuando_usarlo": "Cuando vas a corregirle a alguien algo que vos también hacés.",
+      "cuando_no": "Como excusa para callarte algo grave: después de mirarte, igual hay que decirlo.",
+      "fuente": {
+        "titulo": "Mateo 7:3-5, Reina-Valera 1909",
+        "url": "https://bibliaparalela.com/rv/matthew/7.htm",
+        "fecha": "siglo I, traducción de 1909",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "El pasaje no dice que nunca se corrija: dice en qué orden."
+      ]
+    },
+    {
+      "id": "jesus-que-queres-que-haga",
+      "metodo": "«¿Qué querés que haga por vos?»",
+      "categoria": "servicio",
+      "descripcion": "Un ciego lo llamaba a los gritos. Parecía obvio qué necesitaba, y aun así Jesús le preguntó.",
+      "cita": "¿Qué quieres que te haga?",
+      "como_aplicarlo": "Hacer esa pregunta con esas palabras y esperar la respuesta entera. Repetir lo que entendiste. Recién ahí ofrecer algo.",
+      "cuando_usarlo": "Cuando te piden una mano y ya estás por resolverlo a tu manera.",
+      "cuando_no": "En una urgencia: primero se ayuda.",
+      "fuente": {
+        "titulo": "Marcos 10:46-52, Reina-Valera 1909",
+        "url": "https://bibliaparalela.com/rv/mark/10.htm",
+        "fecha": "siglo I, traducción de 1909",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "inferencia",
+      "advertencias": []
+    },
+    {
+      "id": "jesus-la-que-falta",
+      "metodo": "Salir a buscar al que falta",
+      "categoria": "liderazgo",
+      "descripcion": "Un pastor tiene cien ovejas y se le pierde una. Deja a las noventa y nueve y va a buscarla. Cuando vuelve, junta a los amigos para festejar.",
+      "cita": "¿Qué hombre de vosotros, teniendo cien ovejas, si perdiere una de ellas, no deja las noventa y nueve en el desierto, y va á la que se perdió, hasta que la halle?",
+      "como_aplicarlo": "Hacer la lista de quiénes dejaron de venir o de contestar. Elegir a uno y llamarlo hoy, para saber cómo está y no para reclamarle. Si vuelve, recibirlo sin factura.",
+      "cuando_usarlo": "Cuando alguien del grupo se fue apagando o dejó de aparecer y todos siguen como si nada.",
+      "cuando_no": "Si esa persona pidió que no la busquen: se respeta.",
+      "fuente": {
+        "titulo": "Lucas 15:3-7, Reina-Valera 1909",
+        "url": "https://bibliaparalela.com/rv/luke/15.htm",
+        "fecha": "siglo I, traducción de 1909",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "inferencia",
+      "advertencias": [
+        "En el Evangelio habla de Dios y de quien vuelve a él. Usarlo con un equipo es una aplicación nuestra."
+      ]
+    },
+    {
+      "id": "jesus-un-caso-y-una-pregunta",
+      "metodo": "Un caso y una pregunta",
+      "categoria": "comunicación",
+      "descripcion": "Le preguntaron «¿quién es mi prójimo?» y no dio una definición. Contó lo del samaritano que se paró a ayudar a un herido, y preguntó cuál de los tres había sido el prójimo. La respuesta la dio el otro.",
+      "cita": "¿Quién, pues, de estos tres te parece que fué el prójimo de aquél que cayó en manos de los ladrones?",
+      "como_aplicarlo": "Elegir un caso con gente común y una decisión. Contarlo en menos de un minuto. Cerrar con una pregunta que se conteste con el caso, y callarse.",
+      "cuando_usarlo": "Cuando ya explicaste lo mismo varias veces y te discuten la definición.",
+      "cuando_no": "Si hace falta una instrucción exacta, como en algo de seguridad o de plata.",
+      "fuente": {
+        "titulo": "Lucas 10:25-37, Reina-Valera 1909",
+        "url": "https://bibliaparalela.com/rv/luke/10.htm",
+        "fecha": "siglo I, traducción de 1909",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "El caso tiene que ser verdadero o decirse que es un ejemplo."
+      ]
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "jesus-aguantar-un-maltrato",
+      "falla": "Usar sus palabras para que alguien aguante un maltrato",
+      "hecho": "No es una falla suya: es un mal uso. Hay quien usa la Biblia o el perdón para que una persona siga con quien le pega. Los obispos católicos de Estados Unidos lo condenan y dicen que perdonar no es dar permiso para repetir el abuso.",
+      "regla": "Perdonar no obliga a quedarse. Primero la persona tiene que estar a salvo.",
+      "fuentes": [
+        "https://bibliaparalela.com/rv/matthew/5.htm",
+        "https://www.usccb.org/es/node/51670/cuando-pido-ayuda-una-respuesta-pastoral-la-violencia-domestica-contra-la-mujer"
+      ]
+    },
+    {
+      "id": "jesus-castigar-en-su-nombre",
+      "falla": "Castigar a otros en su nombre",
+      "hecho": "No es una falla suya: es un mal uso. Una aldea no lo quiso recibir y dos discípulos ofrecieron hacer bajar fuego del cielo. Los reprendió y se fueron a otra aldea (Lucas 9:52-56). También se usó su muerte para culpar a los judíos: la Iglesia católica lo rechazó por escrito en 1965.",
+      "regla": "Nadie sale lastimado ni señalado por lo que cree o por no creer.",
+      "fuentes": [
+        "https://bibliaparalela.com/rv/luke/9.htm",
+        "https://www.ewtn.com/es/catolicismo/biblioteca/declaracion-nostra-aetate-15333"
+      ]
+    },
+    {
+      "id": "jesus-fe-en-lugar-del-medico",
+      "falla": "Dejar un tratamiento por la fe",
+      "hecho": "No es una falla suya: es un mal uso. Él mismo dijo que los que necesitan médico son los enfermos (Mateo 9:12).",
+      "regla": "Se puede rezar y además ir al médico. Un tratamiento no se deja por un consejo de esta skill.",
+      "fuentes": [
+        "https://bibliaparalela.com/rv/matthew/9.htm"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "jesus-mito-ayudate",
+      "mito": "«Ayudate, que Dios te ayudará»",
+      "estado": "No está en la Biblia. La idea viene de la Grecia antigua y se hizo popular en inglés con el almanaque de Benjamin Franklin ([Wikipedia](https://en.wikipedia.org/wiki/God_helps_those_who_help_themselves))."
+    },
+    {
+      "id": "jesus-mito-dinero",
+      "mito": "«El dinero es la raíz de todos los males»",
+      "estado": "No lo dijo Jesús. Está en una carta a Timoteo, que lleva el nombre de Pablo, y habla del amor al dinero, no del dinero ([1 Timoteo 6:10](https://bibliaparalela.com/rv/1_timothy/6.htm))."
+    },
+    {
+      "id": "jesus-mito-no-te-da-mas",
+      "mito": "«Dios no te manda más de lo que podés soportar»",
+      "estado": "Jesús no lo dijo, y así tampoco está en la Biblia. Se parece a una frase de Pablo, en 1 Corintios 10:13, que habla de la tentación y no del sufrimiento ([The Gospel Coalition, en inglés](https://www.thegospelcoalition.org/article/god-give-can-handle/))."
+    },
+    {
+      "id": "jesus-mito-25-de-diciembre",
+      "mito": "Que los Evangelios dicen que nació el 25 de diciembre",
+      "estado": "No dan la fecha. Ese día se empezó a festejar siglos después, y es una tradición ([BBC, en 24 Horas](https://www.24horas.cl/internacional/noticias-bbc/en-que-fecha-nacio-jesus-segun-los-evangelios))."
+    }
+  ]
+}

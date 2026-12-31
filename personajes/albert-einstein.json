@@ -1,0 +1,125 @@
+{
+  "persona": "Albert Einstein",
+  "emoji": "💡",
+  "slug": "albert-einstein",
+  "version": "1.0.1",
+  "actualizado": "2026-12-31",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas están traducidas al español. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "einstein-probarlo-en-la-cabeza",
+      "metodo": "Probarlo en la cabeza",
+      "categoria": "pensamiento",
+      "descripcion": "Imaginar la situación llevada al extremo y ver qué se rompe. A los 16 años se preguntó qué vería si corriera a la par de un rayo de luz.",
+      "como_aplicarlo": "Elegir una condición y exagerarla: ¿y si vinieran cien veces más clientes?, ¿y si no viniera nadie? Seguir la escena paso a paso hasta que algo no cierre.",
+      "cuando_usarlo": "Cuando probar de verdad es caro, lento o imposible, y querés encontrar el error antes.",
+      "fuente": {
+        "titulo": "Notas autobiográficas, vía John Norton",
+        "url": "https://sites.pitt.edu/~jdnorton/Goodies/Chasing_the_light/",
+        "fecha": "1949",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "No reemplaza una prueba real cuando se puede hacer barata."
+      ]
+    },
+    {
+      "id": "einstein-primero-la-imagen-despues-las-palabras",
+      "metodo": "Primero la imagen, después las palabras",
+      "categoria": "comunicación",
+      "descripcion": "Pensaba con imágenes y sensaciones que combinaba, y recién después buscaba las palabras.",
+      "cita": "Las palabras o el lenguaje no parecen tener ningún papel en mi mecanismo de pensamiento.",
+      "como_aplicarlo": "Dibujarla sin texto: cajas, flechas, una escena. Mover las piezas hasta que cierre y recién ahí escribir una frase por dibujo.",
+      "cuando_usarlo": "Cuando tenés una idea en la cabeza y no te sale explicarla.",
+      "fuente": {
+        "titulo": "Carta a Jacques Hadamard, vía The Marginalian",
+        "url": "https://www.themarginalian.org/2013/08/14/how-einstein-thought-combinatorial-creativity/",
+        "fecha": "1945",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "einstein-simple-sin-perder-lo-importante",
+      "metodo": "Simple, sin perder lo importante",
+      "categoria": "ejecución",
+      "descripcion": "Que haya la menor cantidad de piezas posible, sin dejar de explicar lo que pasa de verdad.",
+      "como_aplicarlo": "Escribir qué tiene que seguir cumpliendo sí o sí. Sacar de a una pieza y volver a poner la primera que rompa esa lista.",
+      "cuando_usarlo": "Cuando ya recortaste mucho y no sabés si te pasaste.",
+      "fuente": {
+        "titulo": "Conferencia de Oxford, vía Quote Investigator",
+        "url": "https://quoteinvestigator.com/2011/05/13/einstein-simple/",
+        "fecha": "1933-06-10",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "einstein-quedarte-solo-con-una-idea",
+      "falla": "Quedarte solo con una idea",
+      "hecho": "Pasó casi 30 años buscando una teoría única, cada vez más aislado de los otros físicos, y no la encontró.",
+      "regla": "Mostrar la idea seguido a gente que la pueda discutir.",
+      "fuentes": [
+        "https://www.discovermagazine.com/the-sciences/einsteins-grand-quest-for-a-unified-theory"
+      ]
+    },
+    {
+      "id": "einstein-diario-de-viaje",
+      "falla": "Juzgar a un pueblo entero",
+      "hecho": "En el diario de su viaje a Asia, que empezó en octubre de 1922, escribió que los chinos eran trabajadores, sucios y obtusos, y que sería una pena que reemplazaran a las demás razas. En 1946 dijo que la segregación en Estados Unidos era una enfermedad de los blancos.",
+      "regla": "Una impresión de viaje no dice cómo es la gente de un país. Se mira a cada persona.",
+      "fuentes": [
+        "https://www.smithsonianmag.com/smart-news/einsteins-travel-diaries-reveal-his-deeply-troubling-views-race-180969387/"
+      ]
+    },
+    {
+      "id": "einstein-condiciones-a-mileva",
+      "falla": "Tratar a la pareja con una lista de órdenes",
+      "hecho": "En 1914 le puso por escrito a Mileva Marić las condiciones para seguir en la misma casa: ropa lista, tres comidas en su pieza, nada de reproches y callarse cuando él lo pidiera.",
+      "regla": "Si algo se terminó, se habla y se acuerda entre los dos. No se dictan condiciones.",
+      "fuentes": [
+        "https://www.openculture.com/2025/10/einsteins-divorce-letters-and-the-cruel-list-of-marital-demands-he-imposed-on-his-first-wife.html"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "einstein-mito-locura-es-hacer-lo",
+      "mito": "«Locura es hacer lo mismo y esperar otro resultado»",
+      "estado": "Sin ninguna prueba; aparece en grupos de autoayuda en 1981 ([Quote Investigator](https://quoteinvestigator.com/2017/03/23/same/))."
+    },
+    {
+      "id": "einstein-mito-si-tuviera-una-hora",
+      "mito": "«Si tuviera una hora, usaría 55 minutos en pensar el problema»",
+      "estado": "Se la pegaron en 1973, 18 años después de su muerte ([Quote Investigator](https://quoteinvestigator.com/?p=8929))."
+    },
+    {
+      "id": "einstein-mito-todo-tan-simple-como",
+      "mito": "«Todo tan simple como sea posible, pero no más»",
+      "estado": "No hay prueba directa de que lo haya dicho con esas palabras. Quizá las armó el músico Roger Sessions al resumir una idea suya ([Quote Investigator](https://quoteinvestigator.com/2011/05/13/einstein-simple/))."
+    },
+    {
+      "id": "einstein-mito-el-pez-que-trepa",
+      "mito": "El pez que trepa el árbol",
+      "estado": "Sin pruebas de que lo haya dicho ([History](https://history.com/articles/here-are-6-things-albert-einstein-never-said))."
+    },
+    {
+      "id": "einstein-mito-que-le-iba-mal",
+      "mito": "Que le iba mal en matemática",
+      "estado": "Él mismo lo negó ([Time](https://content.time.com/time/specials/packages/article/0,28804,1936731_1936743_1936758,00.html))."
+    }
+  ]
+}

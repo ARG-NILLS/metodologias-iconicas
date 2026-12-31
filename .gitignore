@@ -1,0 +1,10 @@
+# Tu contexto es tuyo: nunca se sube
+contexto*.md
+!contexto.ejemplo.md
+
+# Un ZIP armado para instalar puede llevar tu contexto adentro
+*.zip
+
+__pycache__/
+.DS_Store
+Thumbs.db

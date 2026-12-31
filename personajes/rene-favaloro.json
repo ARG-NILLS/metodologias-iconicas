@@ -1,0 +1,122 @@
+{
+  "persona": "René Favaloro",
+  "emoji": "🫀",
+  "slug": "rene-favaloro",
+  "version": "1.0.0",
+  "actualizado": "2026-12-27",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Varias citas vienen del inglés o de artículos que lo citan. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "favaloro-el-merito-con-nombres",
+      "metodo": "El mérito, con nombres",
+      "categoria": "equipo",
+      "descripcion": "Decía que «nosotros» es más importante que «yo» y que en medicina los avances salen del esfuerzo de muchos. Al hablar del bypass nombraba a sus compañeros de Cleveland.",
+      "como_aplicarlo": "Antes de contar un logro, anotar quién hizo cada parte. Decirlo con nombre y apellido, no «gracias al equipo», y poner también a quien lo había intentado antes.",
+      "cuando_usarlo": "Cuando te felicitan a vos, o vas a presentar un resultado, por algo que hicieron varios.",
+      "cuando_no": "Cuando algo salió mal y la decisión fue tuya: ahí el «nosotros» sirve para esconderse.",
+      "fuente": {
+        "titulo": "Gabriella Captur, Texas Heart Institute Journal",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC387434",
+        "fecha": "2004",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": []
+    },
+    {
+      "id": "favaloro-la-ayuda-anotada-antes",
+      "metodo": "La ayuda, anotada antes",
+      "categoria": "ejecución",
+      "descripcion": "En el campo no había banco de sangre. Sabía dónde vivían los donantes de cada grupo y los llamaba cuando hacía falta.",
+      "pasos": [
+        "Elegir las urgencias que ya te pasaron o son probables.",
+        "Anotar qué hace falta en cada una y quién lo tiene.",
+        "Pedirle el sí a cada persona antes, con calma.",
+        "Revisar la lista cada pocos meses."
+      ],
+      "como_aplicarlo": "Pensar las tres urgencias más probables y anotar quién puede ayudar en cada una, cómo ubicarlo y si ya dijo que sí. Probar los contactos cada tanto.",
+      "cuando_usarlo": "Cuando en cada urgencia arrancás de cero a buscar quién te puede dar una mano.",
+      "fuente": {
+        "titulo": "Gabriella Captur, Texas Heart Institute Journal",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC387434",
+        "fecha": "2004",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Es un ejemplo de organización, no una indicación médica."
+      ]
+    },
+    {
+      "id": "favaloro-ensenar-para-que-no-vuelva",
+      "metodo": "Enseñar para que no vuelva",
+      "categoria": "servicio",
+      "descripcion": "En Jacinto Aráuz no se quedó en curar: juntó a maestros, empleados, padres y gente de las iglesias para enseñar cuidados básicos. Bajaron la mortalidad infantil y las infecciones en los partos.",
+      "como_aplicarlo": "Buscar la consulta que más se repite. Explicar cómo evitarla en una página o en dos minutos, y pedirle a alguien que esa gente ya escucha que lo cuente. Contar cuántas siguen llegando.",
+      "cuando_usarlo": "Cuando mucha gente distinta te trae el mismo problema y se evitaría si supiera algo básico.",
+      "cuando_no": "Si la falla es de lo que hacés vos: eso se arregla, no se le explica al cliente.",
+      "fuente": {
+        "titulo": "Mónica Martin, Perfil",
+        "url": "https://www.perfil.com/noticias/sociedad/rene-favaloro-vida-y-lucha-del-cirujano-que-decia-sin-compromiso-social-no-se-puede-vivir.phtml",
+        "fecha": "2023-07-12",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "inferencia",
+      "advertencias": []
+    },
+    {
+      "id": "favaloro-comparar-aunque-no-te-convenga",
+      "metodo": "Comparar aunque no te convenga",
+      "categoria": "ética",
+      "descripcion": "Criticó a los especialistas que defienden su propio bolsillo, cirujanos incluidos, en vez de comparar con honestidad los tratamientos y elegir el mejor para el paciente.",
+      "como_aplicarlo": "Poner al lado las opciones reales, también la que vende otro y la de no hacer nada. Decir en cuál ganás plata vos y recomendar la que elegirías para alguien tuyo.",
+      "cuando_usarlo": "Cuando te piden consejo y una de las opciones es justo la que vendés vos.",
+      "fuente": {
+        "titulo": "Su libro De La Pampa a los Estados Unidos, citado por el Sindicato Médico del Uruguay",
+        "url": "https://www.smu.org.uy/publicaciones/noticias/noticias106/art2.pdf",
+        "fecha": "1996",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "No es una regla para elegir un tratamiento: eso se habla con un médico."
+      ]
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "favaloro-quince-horas-por-dia",
+      "falla": "Trabajar quince horas por día",
+      "hecho": "En 1975 se presentó en una entrevista como un cirujano que trabajaba quince horas al día.",
+      "regla": "Ponerle un tope a la jornada y tener quién te cubra. La cantidad de horas no es un mérito.",
+      "fuentes": [
+        "https://www.ellitoral.com/informacion-general/memorias-santafe-1975-favaloro-50-anos-entrevista-futuro-argentina-mirada-reflexiones_0_H7z1baTG6G.html"
+      ]
+    },
+    {
+      "id": "favaloro-decidir-en-caliente",
+      "falla": "Decidir en caliente y avisar tarde",
+      "hecho": "Unos alumnos festejaron tirando comida y se puso furioso, porque en el país había hambre. De un día para el otro hizo armar una práctica rural obligatoria, y ellos se enteraron al año siguiente.",
+      "regla": "La razón puede ser buena, pero la medida se piensa en frío y se les cuenta enseguida a los que la van a cumplir.",
+      "fuentes": [
+        "https://www.lavozdesanjusto.com.ar/como-era-trabajar-con-favaloro-el-medico-que-transformo-la-cardiologia"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "favaloro-mito-primer-bypass",
+      "mito": "Que hizo el primer bypass coronario del mundo",
+      "estado": "Hubo operaciones antes, como la de Kolesov en febrero de 1964 y la de Garrett en noviembre de ese año. A Favaloro se le reconoce haberlo establecido, difundido y contado con datos ([Heart Views](https://pmc.ncbi.nlm.nih.gov/articles/PMC2964702))."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "persona": "Taiichi Ohno",
+  "emoji": "🏭",
+  "slug": "taiichi-ohno",
+  "version": "1.0.0",
+  "actualizado": "2026-12-27",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas pasaron del japonés al inglés y de ahí al español. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "ohno-por-que-hasta-la-causa",
+      "metodo": "¿Por qué? hasta la causa",
+      "categoria": "calidad",
+      "descripcion": "Una máquina se paró porque saltó el fusible. En vez de cambiarlo y seguir, preguntó por qué cinco veces y llegó a un filtro que faltaba: por ahí entraba la viruta que gastaba la bomba.",
+      "pasos": [
+        "Ir a ver, no resolverlo de oído.",
+        "Escribir qué pasó, en una línea.",
+        "Preguntar por qué y contestar con algo que viste, no con una suposición.",
+        "Repetir hasta una causa que esté en tus manos.",
+        "Arreglar eso y mirar si vuelve."
+      ],
+      "como_aplicarlo": "Ir al lugar, mirar qué pasó y preguntar por qué hasta llegar a algo que se pueda cambiar para que no vuelva. Cinco es una guía, no una meta.",
+      "cuando_usarlo": "Cuando arreglás algo y al poco tiempo se vuelve a romper igual.",
+      "cuando_no": "Si hay varias causas mezcladas o puede salir alguien lastimado: hace falta un análisis más completo.",
+      "fuente": {
+        "titulo": "Lean Enterprise Institute, que cita la página 17 de su libro",
+        "url": "https://www.lean.org/lexicon-terms/five-whys/",
+        "fecha": "1988",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Si la respuesta es el nombre de una persona, preguntá una vez más: qué hizo fácil ese error."
+      ]
+    },
+    {
+      "id": "ohno-frenar-cuando-aparece-la-falla",
+      "metodo": "Frenar cuando aparece la falla",
+      "categoria": "calidad",
+      "descripcion": "Si algo salía mal, la máquina o la línea se paraba. Admitía que cortaba el trabajo, pero decía que así todos se enteraban y el problema se arreglaba.",
+      "como_aplicarlo": "Definir qué falla obliga a parar y darle permiso a cualquiera para hacerlo. Se frena, se avisa, se arregla y recién ahí se sigue.",
+      "cuando_usarlo": "Cuando todos ven un error, siguen igual y lo dejan para corregir al final.",
+      "cuando_no": "Si frenar de golpe es más peligroso que seguir, o si es un detalle que no pasa al paso siguiente.",
+      "fuente": {
+        "titulo": "Su libro Toyota Production System, citado por Athenarium",
+        "url": "https://athenarium.com/?p=57660",
+        "fecha": "1978",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Si al que frena lo retan, nadie más va a frenar."
+      ]
+    },
+    {
+      "id": "ohno-una-forma-comun-que-cambia",
+      "metodo": "Una forma común, para mejorarla",
+      "categoria": "orden",
+      "descripcion": "Lo primero que hizo como jefe de taller fue fijar una forma de hacer cada trabajo, cualquiera que sirviera para empezar. Después la mejoraban de a un cambio, a prueba y error.",
+      "como_aplicarlo": "Que quien hace la tarea la escriba en una página, como la hace hoy. Todos la siguen, se prueba un cambio por vez y, si mejora, se reescribe la página. Ponerle fecha.",
+      "cuando_usarlo": "Cuando cada uno hace la misma tarea a su manera y no se sabe cuál anda mejor.",
+      "cuando_no": "Si el trabajo es distinto cada vez, como una idea o un diseño.",
+      "fuente": {
+        "titulo": "The Birth of Lean, traducido en Gemba Academy",
+        "url": "https://blog.gembaacademy.com/?p=11430",
+        "fecha": "2009-04-29",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Si el papel no cambia hace meses, ya no es una base para mejorar: para él, las formas de trabajar tenían que cambiar todo el tiempo."
+      ]
+    },
+    {
+      "id": "ohno-hacer-solo-lo-que-piden",
+      "metodo": "Hacer solo lo que pide el que sigue",
+      "categoria": "ejecución",
+      "descripcion": "Copió la idea del supermercado: el paso siguiente se lleva lo que necesita, y el anterior repone solo eso. Antes, cada uno producía y empujaba.",
+      "como_aplicarlo": "Ponerle un tope a lo que puede haber a medio hacer entre un paso y otro. Si está lleno, nadie empieza algo nuevo: ayuda a sacar lo que está trabado.",
+      "cuando_usarlo": "Cuando hay mucho empezado, poco terminado y todo se junta esperando al que sigue.",
+      "cuando_no": "Si la demanda pega saltos grandes o reponer tarda mucho: ahí conviene tener algo guardado.",
+      "fuente": {
+        "titulo": "Su libro Workplace Management, capítulo 18, en Gemba Academy",
+        "url": "https://blog.gembaacademy.com/?p=10933",
+        "fecha": "2006-04-07",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": []
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "ohno-gritar",
+      "falla": "Gritarle a la gente",
+      "hecho": "Gritaba, pateaba y daba encargos imposibles, sobre todo a los jefes. A algunos les costaba dormir.",
+      "regla": "Exigir sobre el trabajo, en privado y sin gritos. Al que tiene miedo se le escapan las malas noticias.",
+      "fuentes": [
+        "https://www.allaboutlean.com/ohno-25-years/",
+        "https://www.leanblog.org/2010/11/masaaki-imai-ohno-respect-for-people/"
+      ]
+    },
+    {
+      "id": "ohno-una-sola-causa",
+      "falla": "Creer que siempre hay una sola causa",
+      "hecho": "Un especialista en seguridad de pacientes criticó los cinco porqués: llevan por un solo camino y a una sola causa, aunque el problema sea complejo.",
+      "regla": "Si en un por qué hay dos respuestas, seguir las dos. En algo grave, usar un método más completo.",
+      "fuentes": [
+        "https://qualitysafety.bmj.com/content/early/2016/09/02/bmjqs-2016-005849.full",
+        "https://psnet.ahrq.gov/issue/problem-5-whys"
+      ]
+    },
+    {
+      "id": "ohno-copiar-las-herramientas",
+      "falla": "Copiar las herramientas y olvidarse de la gente",
+      "hecho": "Muchas empresas tomaron técnicas de Toyota sin formar a su gente. Dos estudiosos del tema dicen que así el sistema cuesta más de armar y de sostener.",
+      "regla": "Antes de sumar tarjetas o tableros, enseñar para qué sirven y dejar que los cambie quien los usa.",
+      "fuentes": [
+        "https://www.ame.org/sites/default/files/target_articles/02-18-1-Ohnos_Method.pdf"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "ohno-mito-quien-invento-los-porques",
+      "mito": "Que Ohno inventó los cinco porqués",
+      "estado": "No está claro. Muchos se los dan a Sakichi Toyoda ([Wikipedia](https://en.wikipedia.org/wiki/Five_whys)). Un instituto que trabaja con Isao Kato, formador de Toyota, dice que no fue ninguno de los dos, sino Kato ([TWI Institute](https://mmx.prnewswire.com/media/1424994/TWII_Kato_Whitepaper.pdf?p=pdf)). Lo seguro es que Ohno los usaba y los contó en su libro."
+    },
+    {
+      "id": "ohno-mito-circulo-de-tiza",
+      "mito": "Que metía a los altos directivos en un círculo de tiza",
+      "estado": "Lo del círculo se cuenta de los jefes que formaba. De los altos directivos nadie recuerda un caso concreto ([Target](https://www.ame.org/sites/default/files/target_articles/02-18-1-Ohnos_Method.pdf))."
+    },
+    {
+      "id": "ohno-mito-sin-estandar-no-hay-mejora",
+      "mito": "«Donde no hay estándar no puede haber mejora»",
+      "estado": "Se la atribuyen, pero el traductor de uno de sus libros no sabe si la escribió ([Gemba Academy](https://blog.gembaacademy.com/?p=11078)). Lo que sí está: «Una forma común, para mejorarla»."
+    }
+  ]
+}

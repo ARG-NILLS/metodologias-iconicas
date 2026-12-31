@@ -1,0 +1,125 @@
+{
+  "persona": "Marco Aurelio",
+  "emoji": "🏛️",
+  "slug": "marco-aurelio",
+  "version": "1.0.0",
+  "actualizado": "2026-12-27",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas salen de sus notas personales, las Meditaciones, y están traducidas del inglés. Para citar textual, usá la fuente. Él las escribió para portarse mejor, no como método de trabajo: la aplicación es nuestra.",
+  "metodos": [
+    {
+      "id": "marco-esperar-gente-dificil",
+      "metodo": "Contar de entrada con la gente difícil",
+      "categoria": "relaciones",
+      "descripcion": "A la mañana se avisaba que ese día se iba a cruzar con metidos, desagradecidos y soberbios. Así no lo agarraban desprevenido. Y se recordaba que estamos hechos para trabajar juntos.",
+      "cita": "Estamos hechos para cooperar.",
+      "como_aplicarlo": "Antes de arrancar, escribir quién puede ponerse difícil hoy y con qué. Al lado, qué vas a contestar y qué necesitás igual de esa persona. Entrar a la charla ya sabiéndolo.",
+      "cuando_usarlo": "A la mañana, si ese día te toca tratar con alguien que te saca de quicio.",
+      "cuando_no": "Si esa persona te maltrata o te amenaza: ahí no se aguanta, se pide ayuda y se pone un límite.",
+      "fuente": {
+        "titulo": "Meditaciones, libro 2, sección 1, traducción de George Long, en Lexundria",
+        "url": "https://lexundria.com/m_aur_med/2.1/lg",
+        "fecha": "siglo II",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Es para llegar tranquilo, no para ir pensando mal de todos."
+      ]
+    },
+    {
+      "id": "marco-sin-agregados",
+      "metodo": "El hecho, sin lo que le agregás",
+      "categoria": "pensamiento",
+      "descripcion": "Te cuentan que alguien habló mal de vos. Eso es lo que te contaron. Que te arruinó, eso lo agregaste vos.",
+      "cita": "No te digas nada más que lo que muestra la primera impresión.",
+      "como_aplicarlo": "Escribir la noticia en una frase, como la filmaría una cámara. Abajo, lo que te imaginaste a partir de eso. Decidir solo con la primera frase y averiguar lo demás.",
+      "cuando_usarlo": "Cuando te llega una mala noticia o una crítica y la cabeza ya armó lo peor.",
+      "cuando_no": "Si hay riesgo para la salud o la seguridad de alguien: se actúa ya, aunque falte información.",
+      "fuente": {
+        "titulo": "Meditaciones, libro 8, sección 49, traducción de George Long, en Lexundria",
+        "url": "https://lexundria.com/m_aur_med/8.49/lg",
+        "fecha": "siglo II",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": [
+        "No es negar lo que sentís. Primero se ordena qué pasó; la bronca o la tristeza pueden estar igual."
+      ]
+    },
+    {
+      "id": "marco-una-cosa-buena-de-cada-uno",
+      "metodo": "Una cosa buena de cada uno",
+      "categoria": "equipo",
+      "descripcion": "Para levantarse el ánimo pensaba en lo bueno de la gente que tenía cerca: uno era trabajador, otro modesto, otro generoso.",
+      "cita": "Cuando quieras alegrarte, pensá en las virtudes de los que viven con vos.",
+      "como_aplicarlo": "Anotar a cada persona del equipo y una cosa concreta que hace bien, con un ejemplo de este mes. Decírsela a una hoy. Si con alguien no te sale ninguna, mirar su trabajo una semana antes de juzgarlo.",
+      "cuando_usarlo": "Cuando estás desanimado con tu equipo y solo les ves los defectos.",
+      "cuando_no": "Para tapar un problema serio: lo bueno se dice, y lo que hay que corregir también.",
+      "fuente": {
+        "titulo": "Meditaciones, libro 6, sección 48, traducción de George Long, en Lexundria",
+        "url": "https://lexundria.com/m_aur_med/6.48/lg",
+        "fecha": "siglo II",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": []
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "marco-sucesion-de-comodo",
+      "falla": "Dejarle el poder a alguien que no estaba listo",
+      "hecho": "Hizo gobernar a su hijo Cómodo con él desde el año 177 y le dejó el imperio. Dion Casio dice que lo había educado lo mejor posible y que lo decepcionó mucho. A Cómodo lo asesinaron en 192 y vino una guerra civil.",
+      "regla": "El que sigue se elige por cómo trabaja, no por el apellido, y se prueba antes con algo chico.",
+      "fuentes": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/72%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Marcus_Aurelius/2%2A.html",
+        "https://www.worldhistory.org/commodus/.md"
+      ]
+    },
+    {
+      "id": "marco-exterminar-a-un-pueblo",
+      "falla": "Querer borrar del mapa al enemigo",
+      "hecho": "Dion Casio cuenta que quiso exterminar por completo a los yáziges, un pueblo contra el que peleaba en el Danubio. Terminó firmando la paz porque se le rebeló un general.",
+      "regla": "Escribir sobre la bondad no alcanza: vale lo que uno les hace a los que tiene enfrente.",
+      "fuentes": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/72%2A.html"
+      ]
+    },
+    {
+      "id": "marco-enfermarse-estudiando",
+      "falla": "Exigirse hasta enfermarse",
+      "hecho": "Su biografía antigua dice que de joven estudió tanto que se arruinó la salud. Fue débil toda la vida.",
+      "regla": "Se corta antes de que el cuerpo corte solo.",
+      "fuentes": [
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Marcus_Aurelius/1%2A.html",
+        "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/72%2A.html"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "marco-mito-todo-es-opinion",
+      "mito": "«Todo lo que oímos es una opinión, no un hecho. Todo lo que vemos es una perspectiva, no la verdad»",
+      "estado": "No aparece en las Meditaciones. PolitiFact lo marcó como falso y un especialista explicó que él sí creía en los hechos ([PolitiFact](https://www.politifact.com/factchecks/2019/sep/26/viral-image/no-marcus-aurelius-didnt-say-about-opinions-and-fa))."
+    },
+    {
+      "id": "marco-mito-vivi-una-buena-vida",
+      "mito": "«Viví una buena vida. Si hay dioses y son justos…»",
+      "estado": "Circula por todos lados con su nombre, pero nadie encontró dónde lo dijo, y no encaja del todo con lo que pensaba ([WIST](https://wist.info/marcus-aureleus/17750/))."
+    },
+    {
+      "id": "marco-mito-privilegio-de-estar-vivo",
+      "mito": "«Cuando te levantes a la mañana, pensá en el privilegio de estar vivo»",
+      "estado": "Aparece recién en una revista de Estados Unidos de la década de 1910, sin decir de dónde salió. Lo que él escribió sobre levantarse es mucho menos dulce ([WIST](https://wist.info/marcus-aureleus/25878/))."
+    }
+  ]
+}

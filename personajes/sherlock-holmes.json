@@ -1,0 +1,178 @@
+{
+  "persona": "Sherlock Holmes",
+  "emoji": "🔍",
+  "slug": "sherlock-holmes",
+  "version": "1.0.1",
+  "actualizado": "2026-12-31",
+  "leyenda_certeza": {
+    "ficcion": "Escena de un libro, siempre con un caso real que la respalda. La prueba es el caso real, no la escena"
+  },
+  "nota_citas": "Personaje de ficción: acierta casi siempre porque el autor ya sabía el final. Acá se usan solo los libros de Arthur Conan Doyle, no las series ni las películas. Las citas están traducidas al español.",
+  "metodos": [
+    {
+      "id": "holmes-buscar-lo-que-falta",
+      "metodo": "Buscar lo que falta",
+      "categoria": "pensamiento",
+      "descripcion": "Una pista también puede ser algo que no pasó. En el libro se llevan un caballo de noche y el perro del establo no ladra. De ahí Holmes saca que el ladrón era alguien que el perro conocía.",
+      "cita": "—El perro no hizo nada esa noche —dice el inspector. —Eso fue lo raro —contesta Holmes.",
+      "como_aplicarlo": "Escribir qué tendría que haber pasado si todo fuera como te lo cuentan: un aviso, un reclamo, un pago, un mail. Marcar lo que no aparece y preguntar por eso primero.",
+      "cuando_usarlo": "Cuando ya revisaste todo lo que hay, no ves nada raro y algo igual no te cierra.",
+      "cuando_no": "Si el dato falta porque nadie lo anotó: que no figure no quiere decir que no haya pasado.",
+      "fuente": {
+        "titulo": "«Estrella de plata», texto completo en Lit2Go (Universidad del Sur de Florida)",
+        "url": "https://etc.usf.edu/lit2go/40/the-memoirs-of-sherlock-holmes/573/adventure-1-silver-blaze/",
+        "fecha": "1892",
+        "tipo": "ficcion"
+      },
+      "caso_real": {
+        "que_paso": "Londres, 1854, brote de cólera en Broad Street. El médico John Snow vio que en la lista de muertos no había nadie de la cervecería, que estaba cerca de la bomba de agua. Fue a preguntar: más de 70 empleados, ningún muerto. Tomaban cerveza y no usaban esa agua. Fue una pista más de que el problema era la bomba.",
+        "titulo": "Universidad de California en Los Ángeles, con el texto de Snow",
+        "url": "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_a.html",
+        "fecha": "1854"
+      },
+      "certeza": "ficcion",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Lo que falta te dice dónde mirar. Todavía hay que confirmarlo: Snow fue y preguntó."
+      ]
+    },
+    {
+      "id": "holmes-primero-los-hechos",
+      "metodo": "Primero los hechos, después el culpable",
+      "categoria": "datos",
+      "descripcion": "Si arrancás con una teoría, empezás a torcer lo que ves para que encaje. Holmes se niega a opinar hasta tener los datos.",
+      "cita": "Es un error grave armar teorías antes de tener datos.",
+      "como_aplicarlo": "Hacer dos listas. En una, lo que alguien vio o midió, con quién y cuándo. En la otra, lo que se supone. No nombrar a nadie hasta que la primera lista alcance para explicar qué pasó.",
+      "cuando_usarlo": "Cuando algo salió mal y ya hay un culpable antes de que alguien lo haya revisado.",
+      "cuando_no": "Si hay peligro: primero se corta el daño con lo que se sabe y se aclara que es provisorio.",
+      "fuente": {
+        "titulo": "«Escándalo en Bohemia», texto completo en Lit2Go (Universidad del Sur de Florida)",
+        "url": "https://etc.usf.edu/lit2go/32/the-adventures-of-sherlock-holmes/345/adventure-1-a-scandal-in-bohemia/",
+        "fecha": "1891",
+        "tipo": "ficcion"
+      },
+      "caso_real": {
+        "que_paso": "El 26 de mayo de 2011, en plena epidemia de una bacteria, funcionarios alemanes culparon a los pepinos españoles. Cinco días después los análisis mostraron que no tenían la bacteria del brote. Eran unos brotes comestibles. Mientras tanto, España perdía unos 200 millones de dólares por semana en ventas.",
+        "titulo": "Wikipedia, brote de E. coli en Alemania de 2011",
+        "url": "https://en.wikipedia.org/wiki/2011_Germany_E._coli_O104:H4_outbreak",
+        "fecha": "2011"
+      },
+      "certeza": "ficcion",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Los alemanes tenían gente enferma y poco tiempo. Avisar rápido estaba bien; el error fue dar por seguro algo sin confirmar."
+      ]
+    },
+    {
+      "id": "holmes-ir-tachando",
+      "metodo": "Ir tachando explicaciones",
+      "categoria": "pensamiento",
+      "descripcion": "Cuando no sabés qué pasó, a veces es más fácil saber qué no pudo pasar. En la novela, el intruso no pudo entrar por la puerta, la ventana ni la chimenea. Entonces buscan en el techo.",
+      "cita": "Cuando descartaste lo imposible, lo que queda, por raro que parezca, tiene que ser la verdad.",
+      "como_aplicarlo": "Anotar todas las explicaciones, también las raras. Al lado de cada una, un hecho que la haría imposible. Buscar ese hecho y tachar. Lo que queda se confirma con una prueba propia.",
+      "cuando_usarlo": "Cuando hay varias explicaciones posibles y no podés repetir lo que pasó para ver cuál es.",
+      "cuando_no": "Si la lista está incompleta: lo que queda parece cierto solo porque no se te ocurrió otra cosa.",
+      "fuente": {
+        "titulo": "«El signo de los cuatro», texto completo en Project Gutenberg",
+        "url": "https://gutenberg.org/cache/epub/2097/pg2097-images.html",
+        "fecha": "1890",
+        "tipo": "ficcion"
+      },
+      "caso_real": {
+        "que_paso": "Chicago, 1982: siete personas murieron por cápsulas de Tylenol envenenadas. ¿Había sido en la fábrica? Las cápsulas venían de dos plantas, una en Pensilvania y otra en Texas. Eso apuntó a que las habían tocado después, ya en los negocios. Más tarde los envases pasaron a venir sellados.",
+        "titulo": "Wikipedia, los asesinatos de Tylenol",
+        "url": "https://en.wikipedia.org/wiki/Tylenol_scare",
+        "fecha": "1982"
+      },
+      "certeza": "ficcion",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Tachar sirvió para saber dónde, no quién: el caso sigue sin resolver.",
+        "El cambio de envases lo cuenta [EBSCO](https://ebsco.com/research-starters/history/seven-people-die-after-taking-cyanide-laced-tylenol)."
+      ]
+    },
+    {
+      "id": "holmes-contarselo-a-otro",
+      "metodo": "Contárselo a otro desde el principio",
+      "categoria": "pensamiento",
+      "descripcion": "Al explicar un problema en voz alta aparecen los huecos. Holmes le cuenta el caso entero a Watson en el tren porque, dice, nada lo aclara tanto.",
+      "cita": "Nada aclara tanto un caso como contárselo a otra persona.",
+      "como_aplicarlo": "Buscar a alguien que no esté en el tema. Contarle los hechos en orden, sin decirle qué pensás. Anotar cada vez que te trabás o que pregunta «¿y eso cómo lo sabés?»: ahí está el hueco.",
+      "cuando_usarlo": "Cuando le diste mil vueltas a un problema vos solo y estás trabado.",
+      "cuando_no": "Si es algo que te confiaron: contalo sin nombres o buscá a alguien que ya lo sepa.",
+      "fuente": {
+        "titulo": "«Estrella de plata», texto completo en Lit2Go (Universidad del Sur de Florida)",
+        "url": "https://etc.usf.edu/lit2go/40/the-memoirs-of-sherlock-holmes/573/adventure-1-silver-blaze/",
+        "fecha": "1892",
+        "tipo": "ficcion"
+      },
+      "caso_real": {
+        "que_paso": "En 1905 Einstein llevaba casi un año trabado con un problema. Fue a ver a su amigo Michele Besso y lo discutieron por todos lados. Ahí se dio cuenta de dónde estaba la clave. Al otro día volvió y, sin saludar, le dijo: «Gracias. Resolví el problema por completo». En cinco semanas terminó la teoría de la relatividad especial.",
+        "titulo": "Physics Today, charla de Einstein en Kioto en 1922",
+        "url": "https://aip.brightspotcdn.com/PTO.v35.i8.45_1.online.pdf",
+        "fecha": "1905"
+      },
+      "certeza": "ficcion",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Lo contó el propio Einstein en 1922. La charla no dice el año de la visita: 1905 es cuando terminó la teoría."
+      ]
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "holmes-cocaina",
+      "falla": "Drogarse por aburrimiento",
+      "hecho": "Cuando no tiene casos se inyecta cocaína. Watson, que es médico, le pide que piense en lo que le va a costar.",
+      "regla": "Si el aburrimiento o el bajón te llevan a consumir, hablalo con alguien de confianza y con un profesional.",
+      "fuentes": [
+        "https://gutenberg.org/cache/epub/2097/pg2097-images.html",
+        "https://etc.usf.edu/lit2go/32/the-adventures-of-sherlock-holmes/345/adventure-1-a-scandal-in-bohemia/"
+      ]
+    },
+    {
+      "id": "holmes-soberbia-con-watson",
+      "falla": "Tener razón y lastimar",
+      "hecho": "Mira el reloj de Watson y le describe en frío la mala vida de su hermano muerto. Se había olvidado de que era alguien querido. Después le pide disculpas.",
+      "regla": "Antes de decir algo cierto que duele, pensar para quién es. Y si ayudó, agradecer.",
+      "fuentes": [
+        "https://gutenberg.org/cache/epub/2097/pg2097-images.html"
+      ]
+    },
+    {
+      "id": "holmes-enganar-para-saber",
+      "falla": "Engañar a alguien para sacarle información",
+      "hecho": "Se hace pasar por plomero y se compromete con la empleada de un chantajista para conocer la casa. Watson le dice que fue demasiado lejos.",
+      "regla": "La información se pide de frente. Si solo sale con una mentira, se busca por otro lado.",
+      "fuentes": [
+        "https://etc.usf.edu/lit2go/178/the-return-of-sherlock-holmes/3233/chapter-vii-the-adventure-of-charles-augustus-milverton"
+      ]
+    },
+    {
+      "id": "holmes-no-comer",
+      "falla": "Dejar de comer para trabajar",
+      "hecho": "En lo más intenso de un caso no come nada. Watson cuenta que llegó a desmayarse.",
+      "regla": "Comer y dormir son parte del trabajo. Con hambre se piensa peor.",
+      "fuentes": [
+        "https://etc.usf.edu/lit2go/178/the-return-of-sherlock-holmes/3227/chapter-ii-the-adventure-of-the-norwood-builder/"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "holmes-mito-elemental",
+      "mito": "«Elemental, mi querido Watson»",
+      "estado": "No está en ninguno de los 56 cuentos ni en las 4 novelas de Conan Doyle. Sí dice «elemental», y la frase se armó después ([Quote Investigator](https://quoteinvestigator.com/2016/07/14/watson/))."
+    },
+    {
+      "id": "holmes-mito-gorra",
+      "mito": "Siempre andaba con la gorra de cazador",
+      "estado": "Conan Doyle nunca la nombra así. Lo más cercano es una «gorra de viaje con orejeras» en un cuento. La imagen se la debemos al dibujante Sidney Paget ([Universidad de Texas](https://sites.utexas.edu/ransomcentermagazine/2012/05/03/sherlock-holmes/))."
+    },
+    {
+      "id": "holmes-mito-existio",
+      "mito": "Existió de verdad",
+      "estado": "No. Lo inventó Conan Doyle, aunque todavía hay gente convencida de lo contrario ([herederos de Conan Doyle](https://conandoyleestate.com/news/did-sherlock-holmes-really-exist-by-richard-pooley))."
+    }
+  ]
+}

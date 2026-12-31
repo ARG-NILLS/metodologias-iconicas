@@ -1,0 +1,89 @@
+{
+  "persona": "Florence Nightingale",
+  "emoji": "🏮",
+  "slug": "florence-nightingale",
+  "version": "1.0.0",
+  "actualizado": "2026-12-27",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas están traducidas al español. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "nightingale-que-pase-tambien-cuando-no-estas",
+      "metodo": "Que pase también cuando no estás",
+      "categoria": "liderazgo",
+      "descripcion": "La pregunta no es «¿cómo hago esto bien?», sino «¿cómo hago para que esto se haga bien siempre?».",
+      "cita": "¿Cómo hago para que esto que está bien se haga siempre?",
+      "como_aplicarlo": "Elegir una tarea que dependa de vos y dejar escrito quién la hace, cuándo y cómo se nota si no se hizo. Faltar un día y mirar qué pasó.",
+      "cuando_usarlo": "Cuando todo sale bien solo cuando estás encima.",
+      "fuente": {
+        "titulo": "Notes on Nursing",
+        "url": "https://www.gutenberg.org/files/17366/17366-h/17366-h.htm",
+        "fecha": "1859",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "nightingale-preguntas-que-no-traen-la-respuesta",
+      "metodo": "Preguntas que no traen la respuesta",
+      "categoria": "datos",
+      "descripcion": "No «¿durmió bien?», sino «¿cuántas horas durmió y a qué hora?». Con preguntas precisas te mienten menos, a propósito o sin querer.",
+      "cita": "Las mentiras, con intención o sin ella, se dicen mucho menos ante preguntas precisas que ante preguntas que sugieren la respuesta.",
+      "como_aplicarlo": "Cambiar cada «¿bien?» por cuánto, cuándo o cuál. Si se contesta con sí o no, reescribirla.",
+      "cuando_usarlo": "Cuando te contestan «todo bien» y después no era así, o vas a hacer una encuesta.",
+      "fuente": {
+        "titulo": "Notes on Nursing",
+        "url": "https://holloway.com/g/notes-on-nursing/sections/what-is-the-use-of-the-question-is-he-better",
+        "fecha": "1859",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "nightingale-que-el-dato-entre-por-los-ojos",
+      "metodo": "Que el dato entre por los ojos",
+      "categoria": "datos",
+      "descripcion": "Convertir la tabla en un dibujo que se entienda de un vistazo. Lo usó para pedir reformas en los hospitales del ejército.",
+      "como_aplicarlo": "Elegir el único dato que tiene que cambiar la decisión y hacer un solo gráfico con esa comparación. Título: la conclusión. Abajo, la decisión que pedís y para cuándo.",
+      "cuando_usarlo": "Cuando tenés los números y nadie te hace caso.",
+      "cuando_no": "Sin revisar antes la cuenta: qué cambia de verdad y qué sigue igual. Tampoco para exagerar la escala ni esconder lo que no conviene.",
+      "fuente": {
+        "titulo": "Texto de 1858, vía Science Museum Group Journal",
+        "url": "https://journal.sciencemuseum.ac.uk/article/nightingale-and-martineau/",
+        "fecha": "1858",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": [
+        "El tipo de gráfico no lo inventó ella sola: el mérito principal es de William Farr."
+      ]
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "nightingale-tardar-en-cambiar-de-idea",
+      "falla": "Tardar en cambiar de idea",
+      "hecho": "Según el proyecto que edita sus obras, aceptó la teoría de los gérmenes recién hacia 1884, aunque ya insistía con la limpieza.",
+      "regla": "Escribir qué prueba te haría cambiar de opinión.",
+      "fuentes": [
+        "https://cwfn.uoguelph.ca/short-papers-excerpts/nightingale-100-years-on/"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "nightingale-mito-que-invento-sola-su",
+      "mito": "Que inventó sola su famoso gráfico",
+      "estado": "El mérito es de William Farr; ella colaboró ([Universidad de Guelph](https://cwfn.uoguelph.ca/short-papers-excerpts/nightingale-100-years-on/))."
+    }
+  ]
+}

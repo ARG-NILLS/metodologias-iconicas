@@ -1,0 +1,449 @@
+{
+  "persona": "Elon Musk",
+  "emoji": "🚀",
+  "slug": "elon-musk",
+  "version": "1.0.0",
+  "actualizado": "2026-12-26",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió él (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (Isaacson, prensa o resúmenes del libro)",
+    "dudoso": "Sin fuente directa o negado por él; no se usa"
+  },
+  "nota_citas": "Las citas están traducidas al español. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "musk-algoritmo",
+      "metodo": "El algoritmo",
+      "categoria": "ejecución",
+      "descripcion": "Cinco pasos en orden fijo para mejorar cualquier proceso: cuestionar, borrar, simplificar, acelerar, automatizar.",
+      "cita": "El error más común de un ingeniero inteligente es optimizar algo que no debería existir.",
+      "pasos": [
+        "Hacer los requisitos menos tontos: todos son tontos, no importa quién los dio. Cada requisito lleva el nombre de una persona, no de un área.",
+        "Borrar la parte o el paso. Si no volvés a agregar al menos el 10 % de lo borrado, borraste poco.",
+        "Simplificar y optimizar, recién después de borrar.",
+        "Acelerar el ciclo, pero no antes de los tres pasos anteriores.",
+        "Automatizar, al final."
+      ],
+      "como_aplicarlo": "Recorrer los cinco pasos en orden. No pasar al siguiente sin terminar el anterior.",
+      "cuando_usarlo": "Antes de mejorar, acelerar o automatizar un proceso, producto o servicio.",
+      "cuando_no": "Reglas legales, contables o de plataformas: se consultan con quien corresponde, no se borran.",
+      "fuente": {
+        "titulo": "Recorrido de Starbase con Everyday Astronaut",
+        "url": "https://everydayastronaut.com/starbase-tour-and-interview-with-elon-musk/",
+        "fecha": "2021-08",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": [
+        "Él mismo automatizó de más la fábrica del Model 3 y lo admitió en abril de 2018: «La automatización excesiva en Tesla fue un error. Mi error.» (Business Standard)"
+      ]
+    },
+    {
+      "id": "musk-memo-tesla-2018",
+      "metodo": "Memo de productividad de Tesla (17 abr 2018)",
+      "categoria": "reuniones y comunicación",
+      "descripcion": "Siete reglas sobre reuniones, jerga, comunicación directa y sentido común, más un pedido de ideas de mejora.",
+      "pasos": [
+        "Reuniones grandes solo si aportan a todos, y cortas.",
+        "Reuniones frecuentes solo para algo urgente; bajar la frecuencia al resolverlo.",
+        "Irse de una reunión o llamada si no aportás: no es de mala educación.",
+        "Nada de siglas ni palabras inventadas.",
+        "Comunicación por el camino más corto, no por la cadena de mando.",
+        "Libre flujo de información entre áreas.",
+        "Sentido común: si una regla da para una tira de Dilbert, se cambia.",
+        "Mandar una nota si algo haría funcionar mejor a la empresa."
+      ],
+      "como_aplicarlo": "Usar cada regla como pregunta de control sobre reuniones y documentos del equipo.",
+      "cuando_usarlo": "Al armar el temario de una reunión, escribir un documento, sacar jerga o códigos propios, o fijar una regla interna.",
+      "cuando_no": "No copiar el cierre del memo («quemamos el aceite de medianoche») como norma de horas.",
+      "fuente": {
+        "titulo": "Electrek: el memo completo",
+        "url": "https://electrek.co/2018/04/17/tesla-model-3-production-goal-6000-units-per-week/",
+        "fecha": "2018-04-17",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "musk-primeros-principios",
+      "metodo": "Primeros principios",
+      "categoria": "pensamiento",
+      "descripcion": "Razonar desde lo básico y no por analogía.",
+      "cita": "Es importante razonar desde primeros principios y no por analogía. (Ejemplo: la batería «cuesta USD 600 por kWh», pero sus materiales valen unos 80.)",
+      "como_aplicarlo": "Descomponer el problema en sus partes y costos reales antes de mirar cómo lo hacen otros.",
+      "cuando_usarlo": "Al fijar precios, estimar costos o cuestionar «siempre se hizo así».",
+      "cuando_no": "Cuando el costo de analizar desde cero supera el valor de la decisión.",
+      "fuente": {
+        "titulo": "Entrevista con Kevin Rose (2012), citada por Diamandis",
+        "url": "https://www.diamandis.com/blog/deconstructing-elon-musk",
+        "fecha": "2012",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "musk-mejor-pieza-ninguna",
+      "metodo": "La mejor pieza es ninguna pieza",
+      "categoria": "ejecución",
+      "descripcion": "Sacar piezas y pasos vale más que mejorarlos. Contó que en las reuniones de diseño de SpaceX pregunta qué se «des-diseñó».",
+      "cita": "La mejor pieza es ninguna pieza; el mejor proceso es ningún proceso.",
+      "como_aplicarlo": "Cerrar cada entrega preguntando qué se sacó.",
+      "cuando_usarlo": "Al revisar una entrega, un catálogo o un flujo.",
+      "cuando_no": "Cuando sacar algo rompe un requisito legal o de seguridad.",
+      "fuente": {
+        "titulo": "Presentación de Starship (28 sep 2019), citada por Spaceflight Now",
+        "url": "https://spaceflightnow.com/2019/09/29/elon-musk-wants-to-move-fast-with-spacexs-starship/",
+        "fecha": "2019-09-28",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "musk-asumir-equivocado",
+      "metodo": "Asumí que estás equivocado",
+      "categoria": "pensamiento",
+      "descripcion": "Buscar crítica activamente; la meta es estar menos equivocado.",
+      "cita": "Una crítica bien pensada de lo que estás haciendo vale oro. Tomá la postura de que estás equivocado: tu meta es estar menos equivocado.",
+      "como_aplicarlo": "Pedir crítica concreta y tratarla como valiosa.",
+      "cuando_usarlo": "Antes de cerrar una decisión o publicar algo.",
+      "cuando_no": "Si la crítica se usa para castigar a quien critica (él mismo lo hizo en Twitter: ver «Lo que no se copia»).",
+      "fuente": {
+        "titulo": "Video citado por Inc. (2017)",
+        "url": "https://inc.com/justin-bariso/it-took-elon-musk-just-3-minutes-to-give-best-business-advice-youll-hear-today.html",
+        "fecha": "2017-11",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "musk-seguro-y-equivocado",
+      "metodo": "Equivocarse sí, estar seguro y equivocado no",
+      "categoria": "pensamiento",
+      "descripcion": "Corolario del algoritmo.",
+      "cita": "Está bien equivocarse. Solo no estés seguro y equivocado.",
+      "como_aplicarlo": "Marcar cada afirmación como medida o estimada.",
+      "cuando_usarlo": "En propuestas, informes y estimaciones.",
+      "fuente": {
+        "titulo": "Elon Musk, biografía de Walter Isaacson (2023), vía notas de Graham Mann",
+        "url": "https://grahammann.net/book-notes/elon-musk-walter-isaacson",
+        "fecha": "2023-09",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Viene de la biografía de Isaacson, leída por resúmenes de terceros. Confirmar la cita en el libro antes de citarla como textual."
+      ]
+    },
+    {
+      "id": "musk-fisica-ley",
+      "metodo": "Solo la física es ley",
+      "categoria": "pensamiento",
+      "descripcion": "Lo que dicta la física es regla; lo demás es recomendación.",
+      "cita": "Las únicas reglas son las que dictan las leyes de la física. Todo lo demás es una recomendación.",
+      "como_aplicarlo": "Separar límites duros de preferencias que se pueden discutir.",
+      "cuando_usarlo": "Al chocar con una regla interna que frena el trabajo.",
+      "cuando_no": "No usarlo para saltear reglas legales, contables o de seguridad: esas son límites duros.",
+      "fuente": {
+        "titulo": "Elon Musk, biografía de Walter Isaacson (2023), vía notas de Graham Mann",
+        "url": "https://grahammann.net/book-notes/elon-musk-walter-isaacson",
+        "fecha": "2023-09",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Viene de la biografía de Isaacson, leída por resúmenes de terceros. Confirmar la cita en el libro antes de citarla como textual."
+      ]
+    },
+    {
+      "id": "musk-urgencia",
+      "metodo": "Urgencia maníaca",
+      "categoria": "ejecución",
+      "descripcion": "La urgencia como principio operativo.",
+      "cita": "Un sentido maníaco de urgencia es nuestro principio operativo.",
+      "como_aplicarlo": "Poner fecha a cada decisión pendiente.",
+      "cuando_usarlo": "Cuando hay decisiones abiertas sin fecha o envíos bloqueados.",
+      "cuando_no": "Nunca como excusa para jornadas largas (ver «Lo que no se copia»).",
+      "fuente": {
+        "titulo": "Elon Musk, biografía de Walter Isaacson (2023), vía notas de Graham Mann",
+        "url": "https://grahammann.net/book-notes/elon-musk-walter-isaacson",
+        "fecha": "2023-09",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Viene de la biografía de Isaacson, leída por resúmenes de terceros. Confirmar la cita en el libro antes de citarla como textual."
+      ]
+    },
+    {
+      "id": "musk-indice-idiota",
+      "metodo": "Índice idiota",
+      "categoria": "ejecución",
+      "descripcion": "Costo del producto final dividido el costo de su materia prima. Si es alto, sobran pasos.",
+      "como_aplicarlo": "Comparar el costo real con el mínimo posible y buscar los pasos que explican la diferencia.",
+      "cuando_usarlo": "Al revisar márgenes o servicios que tardan más de lo esperado.",
+      "cuando_no": "Musk lo usa para piezas físicas; la adaptación a servicios es una inferencia.",
+      "fuente": {
+        "titulo": "Fortune: estilo de gestión de Musk según Isaacson",
+        "url": "https://fortune.com/2023/11/20/elon-musk-10-laws-of-management/",
+        "fecha": "2023-11",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "inferencia",
+      "advertencias": [
+        "Viene de la biografía de Isaacson, leída por resúmenes de terceros. Confirmar la cita en el libro antes de citarla como textual."
+      ]
+    },
+    {
+      "id": "musk-manos-en-el-trabajo",
+      "metodo": "Líder con las manos en el trabajo",
+      "categoria": "liderazgo",
+      "descripcion": "Los líderes técnicos hacen el trabajo, no solo lo miran.",
+      "como_aplicarlo": "Revisar la pieza real, no el resumen.",
+      "cuando_usarlo": "Antes de aprobar una entrega.",
+      "fuente": {
+        "titulo": "Elon Musk, biografía de Walter Isaacson (2023), vía notas de Graham Mann",
+        "url": "https://grahammann.net/book-notes/elon-musk-walter-isaacson",
+        "fecha": "2023-09",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Viene de la biografía de Isaacson, leída por resúmenes de terceros. Confirmar la cita en el libro antes de citarla como textual."
+      ]
+    },
+    {
+      "id": "musk-saltear-niveles",
+      "metodo": "Saltear niveles",
+      "categoria": "comunicación",
+      "descripcion": "Ante un problema, hablar con quien hace el trabajo.",
+      "como_aplicarlo": "Ir directo a la fuente del problema.",
+      "cuando_usarlo": "Cuando un problema se repite o la información llega filtrada.",
+      "fuente": {
+        "titulo": "Elon Musk, biografía de Walter Isaacson (2023), vía notas de Graham Mann",
+        "url": "https://grahammann.net/book-notes/elon-musk-walter-isaacson",
+        "fecha": "2023-09",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Viene de la biografía de Isaacson, leída por resúmenes de terceros. Confirmar la cita en el libro antes de citarla como textual."
+      ]
+    },
+    {
+      "id": "musk-no-pedir",
+      "metodo": "No pedir lo que no harías",
+      "categoria": "liderazgo",
+      "descripcion": "Nunca pedirle al equipo algo que el líder no haría.",
+      "cita": "Nunca le pidas a tu tropa algo que no estés dispuesto a hacer vos.",
+      "como_aplicarlo": "El líder cumple primero cada regla nueva.",
+      "cuando_usarlo": "Al crear una regla o exigencia.",
+      "fuente": {
+        "titulo": "Elon Musk, biografía de Walter Isaacson (2023), vía notas de Graham Mann",
+        "url": "https://grahammann.net/book-notes/elon-musk-walter-isaacson",
+        "fecha": "2023-09",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Viene de la biografía de Isaacson, leída por resúmenes de terceros. Confirmar la cita en el libro antes de citarla como textual."
+      ]
+    },
+    {
+      "id": "musk-actitud",
+      "metodo": "Actitud antes que habilidad",
+      "categoria": "liderazgo",
+      "descripcion": "Al contratar, la actitud pesa más: lo técnico se enseña.",
+      "como_aplicarlo": "Probar actitud con una tarea chica paga.",
+      "cuando_usarlo": "Al contratar o sumar colaboradores.",
+      "cuando_no": "Puestos que exigen una habilidad que no se aprende a tiempo.",
+      "fuente": {
+        "titulo": "Elon Musk, biografía de Walter Isaacson (2023), vía notas de Graham Mann",
+        "url": "https://grahammann.net/book-notes/elon-musk-walter-isaacson",
+        "fecha": "2023-09",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Paráfrasis, no cita textual.",
+        "Viene de la biografía de Isaacson, leída por resúmenes de terceros. Confirmar la cita en el libro antes de citarla como textual."
+      ]
+    },
+    {
+      "id": "musk-arbol-semantico",
+      "metodo": "Árbol semántico",
+      "categoria": "aprendizaje",
+      "descripcion": "Aprender primero el tronco y las ramas (fundamentos), después las hojas (detalles).",
+      "cita": "Es importante ver el conocimiento como una especie de árbol semántico.",
+      "como_aplicarlo": "Antes de un tema nuevo, armar el mapa de fundamentos.",
+      "cuando_usarlo": "Al aprender o enseñar un tema nuevo.",
+      "fuente": {
+        "titulo": "AMA en Reddit (2015), citado por Farnam Street",
+        "url": "https://fs.blog/elon-musk-knowledge/",
+        "fecha": "2015-01",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "musk-surge",
+      "metodo": "Ofensiva concentrada (surge)",
+      "categoria": "ejecución",
+      "descripcion": "En una crisis se muda al lugar del problema hasta resolverlo.",
+      "como_aplicarlo": "Concentrar todo en una sola cosa, con fecha de fin.",
+      "cuando_usarlo": "Ante una crisis puntual con fecha.",
+      "cuando_no": "Como modo permanente de trabajo.",
+      "fuente": {
+        "titulo": "Elon Musk, biografía de Walter Isaacson (2023), vía notas de Graham Mann",
+        "url": "https://grahammann.net/book-notes/elon-musk-walter-isaacson",
+        "fecha": "2023-09",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Viene de la biografía de Isaacson, leída por resúmenes de terceros. Confirmar la cita en el libro antes de citarla como textual."
+      ]
+    }
+  ],
+  "habitos": [
+    {
+      "id": "musk-bloques-largos",
+      "habito": "Bloques largos para pensar",
+      "detalle": "Negó los bloques de 5 minutos: «Definitivamente no hago eso de los 5 minutos. Necesito tiempos largos sin interrupción para pensar.»",
+      "certeza": "confirmado",
+      "copiar": true,
+      "fuente": {
+        "titulo": "Su respuesta en Twitter a una publicación de 2018, vía LADbible",
+        "url": "https://ladbible.com/entertainment/celebrity/elon-musk-explains-truth-five-minute-rule-productivity-success-246696-20250326",
+        "fecha": "2018"
+      }
+    },
+    {
+      "id": "musk-sueno-6h",
+      "habito": "Piso de 6 h de sueño",
+      "detalle": "Con menos de 6 h, hace más horas pero rinde menos.",
+      "certeza": "confirmado",
+      "copiar": true,
+      "fuente": {
+        "titulo": "CNBC",
+        "url": "https://www.cnbc.com/2023/05/18/elon-musk-sacrificing-sleep-for-productivity-gave-me-brain-pain.html",
+        "fecha": "2023-05"
+      }
+    },
+    {
+      "id": "musk-celular-despertar",
+      "habito": "No arrancar con el celular",
+      "detalle": "Llama «un hábito terrible» mirar el celular al despertar; su plan: 20 min de ejercicio antes.",
+      "certeza": "confirmado",
+      "copiar": true,
+      "fuente": {
+        "titulo": "Podcast Full Send, vía Inc.",
+        "url": "https://www.inc.com/jason-aten/elon-musk-says-this-is-a-terrible-habit-what-science-says-you-should-do-instead.html",
+        "fecha": "2022-08"
+      }
+    },
+    {
+      "id": "musk-nocturno",
+      "habito": "Horario nocturno",
+      "detalle": "Se dice «bastante nocturno». Acostarse a las 3 es paráfrasis del medio.",
+      "certeza": "terceros",
+      "copiar": false,
+      "fuente": {
+        "titulo": "Business Insider",
+        "url": "https://www.businessinsider.in/tech/news/elon-musk-says-he-is-fairly-nocturnal-goes-to-bed-about-3-a-m-and-only-sleeps-for-6-hours-a-day/articleshow/93372828.cms",
+        "fecha": "2022-08"
+      }
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "musk-jornadas-largas",
+      "falla": "Jornadas de 80 a 120 h",
+      "hecho": "En 2018 dijo que nadie cambió el mundo con 40 horas por semana, y llamó a ese año «insoportable».",
+      "regla": "Urgencia en las decisiones, no en las horas.",
+      "fuentes": [
+        "https://www.bloomberg.com/news/articles/2018-11-26/elon-musk-says-you-can-change-the-world-working-80-hours-a-week",
+        "https://www.axios.com/2018/08/17/elon-musk-tesla-private-new-york-times-interview"
+      ]
+    },
+    {
+      "id": "musk-plazos-incumplidos",
+      "falla": "Plazos que no se cumplen",
+      "hecho": "Prometió manejo autónomo desde 2016; en 2025 admitió que los autos con Hardware 3 necesitan otra computadora.",
+      "regla": "Plazo interno agresivo, plazo al cliente realista.",
+      "fuentes": [
+        "https://techcrunch.com/2025/01/30/elon-musk-reveals-elon-musk-was-wrong-about-full-self-driving/"
+      ]
+    },
+    {
+      "id": "musk-castiga-critica",
+      "falla": "Pide crítica pero castiga al que critica",
+      "hecho": "En Twitter, nov 2022, despidió a ingenieros que lo criticaron en público o en el Slack interno.",
+      "regla": "La crítica interna se protege siempre.",
+      "fuentes": [
+        "https://www.cnbc.com/2022/11/16/elon-musk-demands-twitter-staff-commit-to-long-hours-or-leave.html"
+      ]
+    },
+    {
+      "id": "musk-ultimatum",
+      "falla": "Ultimátum «hardcore»",
+      "hecho": "Mail de nov 2022: «extremadamente hardcore», «muchas horas a alta intensidad», aceptar en un día o irse.",
+      "regla": "No usar ultimátums con el equipo.",
+      "fuentes": [
+        "https://www.cnbc.com/2022/11/16/elon-musk-demands-twitter-staff-commit-to-long-hours-or-leave.html"
+      ]
+    },
+    {
+      "id": "musk-automatizar-primero",
+      "falla": "Automatizar todo de entrada",
+      "hecho": "Su error admitido en la fábrica del Model 3, abril 2018.",
+      "regla": "Automatizar al final, como dice su propio algoritmo.",
+      "fuentes": [
+        "https://business-standard.com/article/international/humans-are-underrated-excessive-automation-at-tesla-my-mistake-elon-musk-118041400734_1.html"
+      ]
+    },
+    {
+      "id": "musk-caso-extremo",
+      "falla": "Copiar a un caso extremo",
+      "hecho": "Tesla y SpaceX tienen miles de empleados y fábricas.",
+      "regla": "Sesgo de supervivencia y escala distinta (inferencia): probar cada método en chico antes de volverlo regla.",
+      "fuentes": []
+    }
+  ],
+  "mitos": [
+    {
+      "id": "musk-mito-5-minutos",
+      "mito": "Divide el día en bloques de 5 minutos",
+      "estado": "Él lo negó."
+    },
+    {
+      "id": "musk-mito-desayuno-mail",
+      "mito": "Saltea el desayuno y evita el mail",
+      "estado": "Sale de una nota de 2017 sin fuentes (Entrepreneur)."
+    },
+    {
+      "id": "musk-mito-fallar",
+      "mito": "«Si nada falla, no estás innovando lo suficiente»",
+      "estado": "Cita muy repetida sin fuente original ubicada. Excluida del skill."
+    }
+  ]
+}

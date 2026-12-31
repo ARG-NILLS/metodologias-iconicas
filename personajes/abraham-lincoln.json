@@ -1,0 +1,61 @@
+{
+  "persona": "Abraham Lincoln",
+  "emoji": "🎩",
+  "slug": "abraham-lincoln",
+  "version": "1.0.1",
+  "actualizado": "2026-12-31",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas están traducidas al español. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "lincoln-la-carta-que-no-se-manda",
+      "metodo": "La carta que no se manda",
+      "categoria": "comunicación",
+      "descripcion": "Escribir lo que te sale con toda la bronca y no mandarlo. Le escribió una carta durísima al general Meade, la guardó y anotó en el sobre que nunca la envió ni la firmó.",
+      "cita": "Al general Meade, nunca enviada ni firmada.",
+      "como_aplicarlo": "Escribirla entera, sin destinatario puesto, y guardarla. Al día siguiente, rescatar el pedido concreto y mandar solo eso.",
+      "cuando_usarlo": "Cuando estás por contestar enojado.",
+      "cuando_no": "Si te maltratan seguido, esto solo descarga: además hace falta un registro y alguien que lo pueda frenar. En una bronca puntual, el problema se habla igual, al otro día y sin el enojo.",
+      "fuente": {
+        "titulo": "Carta a Meade, en American Battlefield Trust",
+        "url": "https://www.battlefields.org/learn/primary-sources/lincolns-unsent-letter-george-meade",
+        "fecha": "1863-07-14",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": []
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "lincoln-saltear-el-control-porque-hay-apuro",
+      "falla": "Saltear el control porque hay apuro",
+      "hecho": "En 1861 suspendió por su cuenta el derecho a que un juez revise una detención. El presidente de la Corte Suprema dijo que eso le tocaba al Congreso, que recién lo autorizó en 1863.",
+      "regla": "El apuro no habilita a saltear a quien tiene que controlar.",
+      "fuentes": [
+        "https://constitutioncenter.org/blog/lincoln-and-taneys-great-writ-showdown"
+      ]
+    },
+    {
+      "id": "lincoln-igualdad",
+      "falla": "Defender una causa justa y dejar gente afuera",
+      "hecho": "En el debate de Charleston, el 18 de septiembre de 1858, dijo que no estaba, ni había estado nunca, a favor de la igualdad social y política entre blancos y negros.",
+      "regla": "Tener razón en una cosa no te vuelve justo en todo: preguntate a quién estás dejando afuera.",
+      "fuentes": [
+        "https://hd.housedivided.dickinson.edu/node/40413"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "lincoln-mito-dame-seis-horas-para",
+      "mito": "«Dame seis horas para cortar un árbol y uso cuatro en afilar el hacha»",
+      "estado": "No hay pruebas de que la haya dicho; se la atribuyen desde un aviso de herramientas de 1960 ([Quote Investigator](https://quoteinvestigator.com/2014/03/29/sharp-axe/))."
+    }
+  ]
+}

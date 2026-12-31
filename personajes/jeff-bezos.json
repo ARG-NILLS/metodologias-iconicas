@@ -1,0 +1,234 @@
+{
+  "persona": "Jeff Bezos",
+  "emoji": "📦",
+  "slug": "jeff-bezos",
+  "version": "1.0.0",
+  "actualizado": "2026-12-27",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa o alguien que trabajó ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas están traducidas al español. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "bezos-puertas",
+      "metodo": "Puertas de ida y vuelta",
+      "categoria": "decisiones",
+      "descripcion": "Muchas decisiones son reversibles: si sale mal, volvés atrás. Esas se deciden rápido y con poco proceso. Las irreversibles van con calma.",
+      "cita": "Muchas decisiones son reversibles, puertas de ida y vuelta.",
+      "como_aplicarlo": "Preguntar qué costaría volver atrás. Si es poco, decidir hoy. Si es mucho, frenar y analizar.",
+      "cuando_usarlo": "Cuando no sabés cuánto tiempo dedicarle a una decisión.",
+      "cuando_no": "Lo que no tiene vuelta (firmar, borrar, despedir, publicar datos) no se trata como reversible.",
+      "fuente": {
+        "titulo": "Carta a los accionistas de 2016",
+        "url": "https://www.aboutamazon.com/md/news/company-news/2016-letter-to-shareholders",
+        "fecha": "2016",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "bezos-setenta",
+      "metodo": "Decidir con el 70 %",
+      "categoria": "decisiones",
+      "descripcion": "La mayoría de las decisiones se toman con cerca del 70 % de la información que querrías tener. Esperar al 90 % suele ser lento.",
+      "cita": "Equivocarte puede costar menos de lo que pensás; ser lento seguro sale caro.",
+      "como_aplicarlo": "Listar lo que ya sabés y lo que falta. Si lo que falta no cambiaría la decisión, decidir y fijar cuándo se revisa.",
+      "cuando_usarlo": "Cuando venís esperando un dato más y la decisión no sale.",
+      "cuando_no": "Decisiones sin vuelta atrás, o de seguridad, salud o legales.",
+      "fuente": {
+        "titulo": "Carta a los accionistas de 2016",
+        "url": "https://www.aboutamazon.com/md/news/company-news/2016-letter-to-shareholders",
+        "fecha": "2016",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": [
+        "Funciona si después detectás y corregís rápido las malas decisiones: lo dice la misma carta."
+      ]
+    },
+    {
+      "id": "bezos-me-comprometo",
+      "metodo": "No estoy de acuerdo, pero me comprometo",
+      "categoria": "equipo",
+      "descripcion": "Se dice el desacuerdo de frente, el equipo lo pesa y después se avanza en serio, aunque no haya consenso.",
+      "cita": "Esta frase ahorra mucho tiempo.",
+      "como_aplicarlo": "Pedirlo con esas palabras: «Sé que no estamos de acuerdo, ¿te jugás conmigo igual?». Vale también para quien dirige.",
+      "cuando_usarlo": "Cuando una discusión entre personas del equipo no se destraba.",
+      "cuando_no": "Si el desacuerdo es de fondo sobre los objetivos: ahí se sube enseguida a quien puede decidir, en vez de ganar por cansancio.",
+      "fuente": {
+        "titulo": "Carta a los accionistas de 2016",
+        "url": "https://www.aboutamazon.com/md/news/company-news/2016-letter-to-shareholders",
+        "fecha": "2016",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": [
+        "Necesita que alguien tenga la última palabra. Entre socios iguales, primero acuerden cómo se decide."
+      ]
+    },
+    {
+      "id": "bezos-memo",
+      "metodo": "Memo leído en silencio",
+      "categoria": "reuniones y comunicación",
+      "descripcion": "En lugar de diapositivas, un texto de seis páginas con la idea contada de corrido. Se lee en silencio al empezar la reunión.",
+      "como_aplicarlo": "Escribir el memo, hacerlo corregir, dejarlo descansar y volver a editarlo. En la reunión, leer primero y hablar después.",
+      "cuando_usarlo": "Cuando una reunión tiene que decidir algo importante o complejo.",
+      "cuando_no": "Reuniones cortas de seguimiento: escribir un memo ahí cuesta más de lo que ahorra.",
+      "fuente": {
+        "titulo": "Carta a los accionistas de 2017",
+        "url": "https://www.aboutamazon.com/md/news/company-news/2017-letter-to-shareholders",
+        "fecha": "2017",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": [
+        "Según la carta, un gran memo lleva una semana o más. Para un tema chico, una página alcanza (propuesta nuestra)."
+      ]
+    },
+    {
+      "id": "bezos-no-va-a-cambiar",
+      "metodo": "Lo que no va a cambiar",
+      "categoria": "estrategia",
+      "descripcion": "Basar la estrategia en lo que va a seguir igual dentro de diez años. En Amazon: precios bajos, entrega rápida y mucha variedad.",
+      "cita": "Ayuda basar tu estrategia en las cosas que no van a cambiar.",
+      "como_aplicarlo": "Escribir tres cosas que tus clientes van a seguir queriendo en diez años y poner ahí la mayor parte del esfuerzo.",
+      "cuando_usarlo": "Al armar una estrategia o cuando dudás si seguir una moda.",
+      "fuente": {
+        "titulo": "Quote Investigator, con la entrevista de Harvard Business Review",
+        "url": "https://quoteinvestigator.com/2021/03/03/not-change/",
+        "fecha": "2007-10",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "bezos-80-anios",
+      "metodo": "Menos arrepentimiento a los 80",
+      "categoria": "decisiones",
+      "descripcion": "Mirar la decisión desde los 80 años y elegir lo que te deje menos arrepentimientos. Así decidió arrancar Amazon.",
+      "cita": "Quiero minimizar la cantidad de arrepentimientos.",
+      "como_aplicarlo": "Escribir dos frases desde los 80: «me arrepiento de haberlo intentado porque…» y «me arrepiento de no haberlo intentado porque…». Mirar cuál pesa más.",
+      "cuando_usarlo": "Ante una decisión grande y personal, como cambiar de trabajo o emprender.",
+      "cuando_no": "Decisiones del día a día. Tampoco reemplaza hacer las cuentas.",
+      "fuente": {
+        "titulo": "Entrevista citada por Business Insider",
+        "url": "https://www.businessinsider.in/jeff-bezos-uses-a-simple-exercise-to-decide-which-risks-are-worth-taking/articleshow/59182230.cms",
+        "fecha": "sin fecha en la nota",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": [
+        "Arrancó con respaldo: sus padres invirtieron USD 245.573 en 1995 (Fortune). Mirá primero cuánto podés perder."
+      ]
+    },
+    {
+      "id": "bezos-anecdota",
+      "metodo": "Si la anécdota contradice al dato",
+      "categoria": "datos",
+      "descripcion": "Cuando los datos dicen una cosa y las historias de clientes otra, suelen tener razón las historias: quizás se está midiendo mal.",
+      "cita": "Cuando los datos y las anécdotas no coinciden, las anécdotas suelen tener razón.",
+      "como_aplicarlo": "Vivir el caso como cliente: llamar, comprar o pedir ayuda, y comparar con lo que dice la métrica.",
+      "cuando_usarlo": "Cuando el tablero dice que está todo bien y los clientes se quejan.",
+      "fuente": {
+        "titulo": "Entrevista con Lex Fridman, vía TweakTown",
+        "url": "https://www.tweaktown.com/news/95066/jeff-bezos-explains-the-legendary-call-he-made-to-amazon-customer-service/",
+        "fecha": "sin fecha en la nota",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": [
+        "Su ejemplo: la métrica marcaba cerca de 1 minuto de espera y él esperó más de 10 en plena reunión.",
+        "«Suelen» no es «siempre»: una queja es motivo para revisar la medición, no para tirar los datos."
+      ]
+    },
+    {
+      "id": "bezos-comunicado-primero",
+      "metodo": "Comunicado de prensa primero",
+      "categoria": "producto",
+      "descripcion": "Escribir el anuncio del producto antes de construirlo: qué hace, para qué existe y qué beneficios tiene, simple y al grano.",
+      "pasos": [
+        "Escribir el comunicado de prensa.",
+        "Escribir las preguntas frecuentes.",
+        "Definir la experiencia del cliente.",
+        "Escribir el manual de uso."
+      ],
+      "como_aplicarlo": "Escribir media página como si ya estuviera a la venta: para quién es, qué problema resuelve y por qué es mejor que lo que usan hoy.",
+      "cuando_usarlo": "Al arrancar un producto o servicio nuevo.",
+      "fuente": {
+        "titulo": "Werner Vogels, director técnico de Amazon",
+        "url": "https://www.allthingsdistributed.com/2006/11/working_backwards.html",
+        "fecha": "2006-11-01",
+        "tipo": "terceros"
+      },
+      "certeza": "terceros",
+      "tipo": "hecho",
+      "advertencias": [
+        "Es una práctica de Amazon que cuenta Vogels: su nota no nombra a Bezos."
+      ]
+    }
+  ],
+  "habitos": [
+    {
+      "id": "bezos-sueno-8h",
+      "habito": "Dormir ocho horas",
+      "detalle": "Dice que así piensa mejor y tiene más energía: le pagan por pocas decisiones de mucha calidad.",
+      "certeza": "confirmado",
+      "copiar": true,
+      "fuente": {
+        "titulo": "The Economic Club of Washington, D.C.",
+        "url": "https://www.economicclub.org/sites/default/files/BezosExcerpts.pdf",
+        "fecha": "2018-09-13"
+      }
+    },
+    {
+      "id": "bezos-reuniones-antes-almuerzo",
+      "habito": "Reuniones difíciles antes del almuerzo",
+      "detalle": "Si a las 5 de la tarde aparece algo complejo, lo deja para las 10 de la mañana siguiente.",
+      "certeza": "confirmado",
+      "copiar": true,
+      "fuente": {
+        "titulo": "The Economic Club of Washington, D.C.",
+        "url": "https://www.economicclub.org/sites/default/files/BezosExcerpts.pdf",
+        "fecha": "2018-09-13"
+      }
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "bezos-velocidad",
+      "falla": "Velocidad a cualquier costo",
+      "hecho": "Un informe del Senado de EE. UU. dice que en 2023 sus depósitos registraron más de 30 % más lesiones que el promedio del sector. Amazon lo rechaza.",
+      "regla": "Ningún plazo vale la salud de la gente.",
+      "fuentes": [
+        "https://www.npr.org/2024/12/16/nx-s1-5230240/amazon-injury-warehouse-senate-investigation"
+      ]
+    },
+    {
+      "id": "bezos-sin-espalda",
+      "falla": "Apostar fuerte sin espalda",
+      "hecho": "El teléfono Fire Phone le costó a Amazon USD 170 millones.",
+      "regla": "Arriesgar solo lo que podés perder.",
+      "fuentes": [
+        "https://www.geekwire.com/2016/amazons-jeff-bezos-fire-phone-working-much-bigger-failures-right-now/"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "bezos-mito-sin-plata",
+      "mito": "Arrancó sin plata, en un garaje",
+      "estado": "Lo de «sin plata» es falso: sus padres pusieron USD 245.573 en 1995 ([Fortune](https://fortune.com/2018/07/31/jeff-bezos-family-investment-amazon/)). Lo del garaje no lo verificamos."
+    }
+  ]
+}

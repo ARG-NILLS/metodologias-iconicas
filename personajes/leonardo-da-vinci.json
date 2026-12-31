@@ -1,0 +1,91 @@
+{
+  "persona": "Leonardo da Vinci",
+  "emoji": "🎨",
+  "slug": "leonardo-da-vinci",
+  "version": "1.0.0",
+  "actualizado": "2026-12-27",
+  "leyenda_certeza": {
+    "confirmado": "Lo dijo o escribió la persona (cita directa en una fuente abierta)",
+    "terceros": "Lo cuenta otro (biógrafo, prensa, archivo o alguien que estuvo ahí)",
+    "dudoso": "Sin fuente directa o mal atribuido; no se usa"
+  },
+  "nota_citas": "Las citas están traducidas al español. Para citar textual, usá el original de la fuente.",
+  "metodos": [
+    {
+      "id": "leonardo-mirarlo-con-ojos-nuevos",
+      "metodo": "Mirarlo con ojos nuevos",
+      "categoria": "calidad",
+      "descripcion": "Ver tu trabajo en un espejo, dejarlo un rato y alejarte. Así aparecen los errores que ya no ves.",
+      "cita": "Conviene dejar seguido el trabajo y tomarse un pequeño descanso.",
+      "pasos": [
+        "Mirarlo en un espejo.",
+        "Dejarlo un rato y volver.",
+        "Alejarse para verlo entero y chico."
+      ],
+      "como_aplicarlo": "Cambiar cómo lo ves: en espejo, en el celular, en blanco y negro o leído en voz alta. Descansar antes de la última revisión.",
+      "cuando_usarlo": "Cuando trabajaste tanto en algo que no le encontrás los errores.",
+      "fuente": {
+        "titulo": "Cuadernos, párrafo 530",
+        "url": "https://sacred-texts.com/aor/dv/0530.htm",
+        "fecha": "sin fecha en la página",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "leonardo-buscar-formas-en-las-manchas",
+      "metodo": "Buscar formas en las manchas",
+      "categoria": "creatividad",
+      "descripcion": "Mirar algo sin sentido, como una pared manchada, y anotar lo que te sugiere.",
+      "como_aplicarlo": "Tomar una foto, una textura o tres palabras al azar y anotar diez cosas que te sugieran. Elegir una y desarrollarla.",
+      "cuando_usarlo": "Cuando necesitás ideas y estás en blanco.",
+      "cuando_no": "Para decidir entre ideas que ya tenés.",
+      "fuente": {
+        "titulo": "Cuadernos, párrafo 508",
+        "url": "https://www.fromoldbooks.org/Richter-NotebooksOfLeonardo/section-8/item-508.html",
+        "fecha": "sin fecha en la página",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "hecho",
+      "advertencias": []
+    },
+    {
+      "id": "leonardo-preguntas-con-nombre",
+      "metodo": "Preguntas con nombre",
+      "categoria": "aprendizaje",
+      "descripcion": "Una lista de lo que querés aprender con la persona que lo sabe al lado. En su lista de hacia 1490, 8 de 15 puntos eran preguntarle a alguien.",
+      "como_aplicarlo": "Escribir la pregunta exacta y, al lado, quién la sabe. Preguntar esta semana.",
+      "cuando_usarlo": "Cuando te falta saber algo puntual y seguro alguien ya lo resolvió.",
+      "fuente": {
+        "titulo": "Lista de Milán, vía Open Culture",
+        "url": "https://www.openculture.com/2014/12/leonardo-da-vincis-to-do-list-circa-1490-is-much-cooler-than-yours.html",
+        "fecha": "hacia 1490",
+        "tipo": "primaria"
+      },
+      "certeza": "confirmado",
+      "tipo": "inferencia",
+      "advertencias": []
+    }
+  ],
+  "no_copiar": [
+    {
+      "id": "leonardo-no-entregar",
+      "falla": "No entregar",
+      "hecho": "Dejó varias obras sin terminar. Abandonó el encargo de la Adoración de los Reyes Magos, y los frailes le pidieron otra, distinta, a Filippino Lippi.",
+      "regla": "Fijar fecha de entrega antes de empezar a mejorar.",
+      "fuentes": [
+        "https://www.dailyartmagazine.com/the-unfinished-works-of-leonardo-da-vinci/"
+      ]
+    }
+  ],
+  "mitos": [
+    {
+      "id": "leonardo-mito-la-simplicidad-es-la",
+      "mito": "«La simplicidad es la máxima sofisticación»",
+      "estado": "Se la atribuyen recién desde el 2000; la idea viene de una novela de 1931 ([Quote Investigator](https://quoteinvestigator.com/2015/04/02/simple/))."
+    }
+  ]
+}

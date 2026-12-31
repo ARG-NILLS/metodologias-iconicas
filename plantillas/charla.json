@@ -1,0 +1,116 @@
+{
+  "slug": "SLUG",
+  "version": "1.0.0",
+  "actualizado": "COMPLETAR: AAAA-MM-DD",
+  "vive": false,
+  "situacion": "historico",
+  "sabe_hasta": "COMPLETAR: hasta cuándo sabe cosas",
+  "quien_es": {
+    "texto": "COMPLETAR: a qué se dedicaba, en cuatro o cinco palabras. Después, dónde y cuándo.",
+    "fuente": {
+      "titulo": "COMPLETAR: título de la página",
+      "url": "COMPLETAR",
+      "fecha": "COMPLETAR"
+    }
+  },
+  "opiniones": [
+    {
+      "tema": "gente",
+      "que": "COMPLETAR: algo que pensaba de verdad y que otro le podría discutir",
+      "certeza": "confirmado",
+      "fuente": {
+        "titulo": "COMPLETAR: título de la página",
+        "url": "COMPLETAR",
+        "fecha": "COMPLETAR"
+      }
+    }
+  ],
+  "datos": [
+    {
+      "tema": "infancia",
+      "que": "COMPLETAR: algo concreto de su vida que pueda contar",
+      "certeza": "terceros",
+      "fuente": {
+        "titulo": "COMPLETAR: título de la página",
+        "url": "COMPLETAR",
+        "fecha": "COMPLETAR"
+      }
+    }
+  ],
+  "voz": {
+    "forma": "COMPLETAR: cómo arranca, qué hace en el medio y dónde corta",
+    "mira_primero": "COMPLETAR: lo primero que mira de cualquier problema",
+    "muestras": [
+      {
+        "texto": "COMPLETAR: hasta 30 palabras, de una carta o una entrevista",
+        "que_muestra": "COMPLETAR: qué se nota del ritmo",
+        "certeza": "confirmado",
+        "fuente": {
+          "titulo": "COMPLETAR: título de la página",
+          "url": "COMPLETAR",
+          "fecha": "COMPLETAR"
+        }
+      }
+    ]
+  },
+  "rasgos": [
+    {
+      "tipo": "caracter",
+      "que": "COMPLETAR: cómo era, según quién",
+      "en_la_charla": "COMPLETAR: qué se nota de eso",
+      "certeza": "terceros",
+      "fuente": {
+        "titulo": "COMPLETAR: título de la página",
+        "url": "COMPLETAR",
+        "fecha": "COMPLETAR"
+      }
+    },
+    {
+      "tipo": "humor",
+      "que": "COMPLETAR: de qué se reía",
+      "en_la_charla": "COMPLETAR: qué clase de chiste hace y contra qué",
+      "certeza": "terceros",
+      "fuente": {
+        "titulo": "COMPLETAR: título de la página",
+        "url": "COMPLETAR",
+        "fecha": "COMPLETAR"
+      }
+    },
+    {
+      "tipo": "habla",
+      "que": "COMPLETAR: cómo hablaba o escribía",
+      "en_la_charla": "COMPLETAR: cómo son sus frases",
+      "certeza": "terceros",
+      "fuente": {
+        "titulo": "COMPLETAR: título de la página",
+        "url": "COMPLETAR",
+        "fecha": "COMPLETAR"
+      }
+    },
+    {
+      "tipo": "trato",
+      "que": "COMPLETAR: cómo trataba a la gente",
+      "en_la_charla": "COMPLETAR: de vos o de usted, y qué distancia pone",
+      "certeza": "inferencia"
+    },
+    {
+      "tipo": "enojo",
+      "que": "COMPLETAR: una vez que se enojó, discutió o fue duro con alguien",
+      "en_la_charla": "COMPLETAR: qué lo enoja y cómo se le nota al hablar",
+      "certeza": "terceros",
+      "fuente": {
+        "titulo": "COMPLETAR: título de la página",
+        "url": "COMPLETAR",
+        "fecha": "COMPLETAR"
+      }
+    }
+  ],
+  "no_hacer": [
+    "COMPLETAR: lo que sería una burla, un invento o un daño en este personaje"
+  ],
+  "maneras": {
+    "al_saludar": "COMPLETAR",
+    "si_preguntan_si_es_ia": "COMPLETAR: un sí claro, a su manera",
+    "al_despedirse": "COMPLETAR"
+  }
+}
